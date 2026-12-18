@@ -407,6 +407,41 @@ O maior volume do projeto, sem equivalente no wiki.
         nos idiomas do `README.md` e entradas no `CHANGELOG.md`.
   - [x] Créditos nas notas da release: Carlos Mozart (AllGenWiki), PRs #60
         e #178.
+- [x] **Beta 0.6.0** (14/12):
+      [release v0.6.0](https://github.com/ZallaxDev/emerald-3ds/releases/tag/v0.6.0).
+      Os 70 textos de ajuda novos (as telas de **?**) já vieram em
+      português; 4 deles fugiam do glossário (corrigidos no #335). Conferido
+      no 3DS.
+- [ ] Terceira leva de PRs, testada no 3DS com builds locais (17/12). Desde
+      a 0.6 o `CONTRIBUTING` manda os PRs de fork para o ramo
+      `integration`, e não mais para o `dev`:
+  - [ ] [#335](https://github.com/ZallaxDev/emerald-3ds/pull/335), só o
+        português: os textos da 0.5.0 e da 0.6.0 que ainda estavam em
+        inglês (IV/EV, "Versão", "Aperte START para sair."), a ajuda das
+        opções com os termos do glossário, PS e os status (ENV, PAR, DOR,
+        CON, QUE) nos quadros da batalha, e as artes com palavras em inglês
+        redesenhadas: MO na BOLSA, DINHEIRO na loja, PS na tela da equipe,
+        DESCONHECIDA na área da POKéDEX, CARTÃO DE TREINADOR e INSÍGNIAS no
+        cartão, e FECHAR CAIXA, EQUIPE e DADOS no PC.
+  - [ ] [#336](https://github.com/ZallaxDev/emerald-3ds/pull/336), para
+        todos os idiomas: descrições de itens, golpes e golpes de concurso
+        na largura toda da caixa da tela de baixo, e o "º" e o "ª" nos
+        rótulos (o "Nº ID" aparecia como "N? ID").
+  - [ ] [#337](https://github.com/ZallaxDev/emerald-3ds/pull/337), patches
+        `0108` a `0111`: os atributos que a natureza sobe em vermelho e o
+        que ela desce em azul, o SIM/NÃO da batalha em botões na tela de
+        toque (e fora da tela de cima), o menu da loja só na tela de baixo
+        e a caixa da ligação do POKéNAV no rodapé da tela de cima. Esses
+        patches mudam arquivos que os pacotes dos outros idiomas conferem
+        pelo hash; os pacotes foram movidos para eles com
+        `tools/rebase_locale_manifests.py`, e por isso as quatro mudanças
+        vão num PR só (os `.json.gz` dariam conflito em PRs separados).
+- [ ] Pendências achadas nos testes da 0.6, ainda sem PR: a transição da
+      primeira batalha de cada sessão trava cerca de meio segundo (do port,
+      não da tradução), o "Lv" do jogo nas telas GBA (deveria ser "Nv."), a
+      caixa de texto da batalha mais larga, o quadro de PS que pula no
+      início da batalha e o SIM/NÃO da tela de evolução, ainda não visto no
+      3DS.
 - [ ] Verificação do pacote: o 3DSX PT aceita só o pacote PT, e o 3DSX
       inglês recusa o pacote PT. Ainda não conferido por nós na 0.5.0.
 - [ ] Nota em `AI_DISCLOSURE.md` sobre a tradução feita com ajuda de IA: o
