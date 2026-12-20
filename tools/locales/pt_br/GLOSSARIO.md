@@ -28,7 +28,7 @@ houver um, e registre a escolha na segunda tabela.
 | Item | ITEM | |
 | Level | NÍVEL (NV.) | |
 | Mom | MAMÃE | |
-| Money | POKÉMOEDA | dinheiro do jogo |
+| Money | POKÉMOEDA | o nome da moeda; o rótulo (cartão, caixa da loja) é DINHEIRO, na segunda tabela |
 | Nature | NATUREZA | |
 | Natures (Hardy … Quirky) | ESFORÇADA, CARENTE, VALENTE, FIRME, SAPECA, AUDACIOSA, DÓCIL, RELAXADA, REBELDE, NEGLIGENTE, TÍMIDA, AGITADA, SÉRIA, ALEGRE, INGÊNUA, MODESTA, TRANQUILA, QUIETA, ENVERGONHADA, RABUGENTA, CALMA, GENTIL, ATREVIDA, CUIDADOSA, PECULIAR | Bulbapedia `pt_br`, no feminino; Relaxed é RELAXADA (alternativo oficial) para não repetir TRANQUILA (Mild); Bashful (TÍMIDA no Brasil, como Timid) é ENVERGONHADA, escolha do projeto |
 | Nickname | APELIDO | |
@@ -211,6 +211,11 @@ Os nomes dos POKéMON não se traduzem.
 | Fossil Regenerator / Shipyard | REGENERADOR DE FÓSSEIS / ESTALEIRO | |
 | Trade Center (CLUBE SEM FIO) | CENTRO DE TROCAS | `event_scripts.s`, 23/10; a CENTRAL DE TROCAS da FRONTEIRA é outra coisa (troca de Pontos de Batalha) |
 | Wallpaper “FRIENDS” (PC) | “AMIGOS” | o pai da WALDA cita o nome: o menu do PC (`gPCText_Friends`, em `strings.c`) deve usar o mesmo |
+| Money (rótulo) | DINHEIRO | cartão de treinador e caixa de dinheiro da loja, redesenhada pelo port (`3ds_icons_ptbr.c`); POKÉMOEDA é o nome da moeda, 17/12 |
+| Trainer Card | CARTÃO DE TREINADOR | título do cartão, redesenhado; no cabeçalho HD, CARTÃO TREIN. (conferir o oficial no Bulbapedia) |
+| Area Unknown (área da POKéDEX) | ÁREA DESCONHECIDA | no quadro GBA só cabe DESCONHECIDA (76 px), 17/12 |
+| Close Box / Party Pokémon / Pkmn Data (PC) | FECHAR CAIXA / EQUIPE / DADOS | botões e título do PC, redesenhados; CANCEL é VOLTAR, como nos menus, 17/12 |
+| Lv (símbolo de nível das telas GBA) | Nv | NÍVEL (NV.) é o oficial; no símbolo de um caractere o ponto não cabe, como o "Lv" do inglês não tem; 19/12 |
 
 ## Nomes de itens
 
