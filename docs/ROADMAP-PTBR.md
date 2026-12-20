@@ -444,10 +444,17 @@ O maior volume do projeto, sem equivalente no wiki.
         na build em português ("Aperte START para sair.").
 - [ ] Pendências achadas nos testes da 0.6, ainda sem PR: a transição da
       primeira batalha de cada sessão trava cerca de meio segundo (do port,
-      não da tradução), o "Lv" do jogo nas telas GBA (deveria ser "Nv."), a
-      caixa de texto da batalha mais larga, o quadro de PS que pula no
-      início da batalha e o SIM/NÃO da tela de evolução, ainda não visto no
-      3DS.
+      não da tradução), o quadro de PS que pula no início da batalha (falta
+      um vídeo no modo 2D para achar a causa) e o SIM/NÃO da tela de
+      evolução, que já usa o toque mas ainda não foi visto no 3DS.
+      - [ ] Em teste na `teste-local7` (20/12), ainda sem PR: o "Lv" das
+            telas GBA desenhado como "Nv" nas cinco fontes (patch 0112 e o
+            port) e o espaço em "Nº ID " no cartão clássico.
+      - Adiada (20/12): a caixa de texto da batalha na largura do painel. O
+        port copia a janela de 208 px do jogo e as quebras vêm prontas;
+        ocupar os 400 px pede que o port desenhe a mensagem por conta
+        própria. Fica para uma rodada própria, talvez proposta antes ao
+        autor num issue.
 - [ ] Verificação do pacote: o 3DSX PT aceita só o pacote PT, e o 3DSX
       inglês recusa o pacote PT. Ainda não conferido por nós na 0.5.0.
 - [ ] Nota em `AI_DISCLOSURE.md` sobre a tradução feita com ajuda de IA: o
