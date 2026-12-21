@@ -57,11 +57,13 @@ encontro, e os ganchos de `.claude/settings.json` cuidam da rotina:
 
 Para não pisar no trabalho do outro PC:
 
-- **Patches novos do port** nascem em `E:\GitHub\emerald3ds-dev`, o clone do
-  port original, com o próximo número livre em `patches/pokeemerald/` de lá.
-  Se o PC não tiver essa pasta, pergunte ao usuário antes de criar um patch.
+- **Patches do port são feitos só no PC que tem a pasta**
+  `E:\GitHub\emerald3ds-dev` (o clone do port original; só um dos dois a
+  tem), com o próximo número livre em `patches/pokeemerald/` de lá. No outro
+  PC, não crie patches: avise o usuário do que precisa mudar.
 - **O catálogo existe nos dois repositórios**: uma mudança em
-  `tools/locales/pt_br/` daqui precisa ser feita também no `emerald3ds-dev`.
+  `tools/locales/pt_br/` daqui precisa ser feita também no `emerald3ds-dev`,
+  pelo PC que tem a pasta.
 - **PRs ao port original** (`ZallaxDev/emerald-3ds`): nunca abra nem atualize
   um sem o usuário testar a build no 3DS e autorizar. Até lá, só commits
   locais no `emerald3ds-dev`.
