@@ -32,6 +32,15 @@ Anote numa foto o que estiver errado.
       BATALHA no mapa; na CÚPULA, VOLTAR e SAIR na tabela do torneio.
 - [ ] **Bate-papo da SALA UNIÃO** (precisa de dois consoles): VOLTAR,
       TROCAR, ENVIAR e REGISTRO.
+- [ ] **OPÇÕES → MUNDO → AJUDAS**: ligar EFICÁCIA e MUDANÇAS ATRIB. (vêm
+      desligadas); o **?** de cada uma explica o que faz.
+- [ ] **EFICÁCIA, em batalha → LUTAR**: ×2, ×4, ×1/2, ×1/4, ×0 ou ×1 no
+      canto de cada golpe de dano, contra uma espécie já capturada; nada
+      contra uma que você nunca capturou. Em batalha dupla, também na
+      escolha do alvo.
+- [ ] **MUDANÇAS ATRIB., em batalha**: depois de um golpe que mude
+      atributos, o atributo e o número no menu (os do inimigo em cima, os do
+      seu POKéMON no meio); some quando ele é trocado.
 - [ ] **Versão 0.6.1** nas opções.
 
 ## Logo ao abrir (qualquer ponto do jogo)
