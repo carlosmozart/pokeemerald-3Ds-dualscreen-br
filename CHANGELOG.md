@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- RELEARN MOVES (OPTIONS > WORLD > MOVES, off by default): RELEARN in the
+  menu of a Pokémon with forgotten level-up moves opens the Move Relearner's
+  list, with no Heart Scale, and goes back to the party, or to the
+  field when the party menu is on the bottom screen. Not in the battle
+  facilities' challenges nor with other players.
+- FORGET HMS (OPTIONS > WORLD > MOVES, off by default): a new move can take
+  an HM move's place without the Move Deleter.
 - Luma3DS's Rosalina menu no longer freezes a New 3DS when it closes: the
   voxel world's builder runs on the console's third core. On an Old 3DS it
   stays on the system core, where it keeps up with the bike, and closing
