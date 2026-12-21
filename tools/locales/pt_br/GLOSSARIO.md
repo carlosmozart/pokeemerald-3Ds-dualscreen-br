@@ -220,6 +220,11 @@ Os nomes dos POKéMON não se traduzem.
 | Up / Down (depois de dar um POKéBLOCK) | SUBIU / CAIU | redesenhados pelo port, 21/12 |
 | Start (misturador de FRUTAS, depois de 3, 2, 1) | JÁ! | redesenhado pelo port, 21/12 |
 | Credit (roleta) | FICHAS | o rótulo sobre as fichas do jogador, redesenhado pelo port, 21/12 |
+| UPPER / lower / others (teclado de nomes) | ABC / abc / 123!? | como na tela de toque; redesenhados pelo port, 21/12 |
+| Applause (concursos) | APLAUSOS | redesenhado pelo port, 21/12 |
+| Next Turn (concursos) | PRÓX. VEZ | redesenhado pelo port, 21/12 |
+| A-Z Mode / Group Mode (FALA FÁCIL) | MODO A-Z / MODO GRUPO | DELETE é APAGAR; redesenhados pelo port, 21/12 |
+| Register (botão R do bate-papo) | REGISTRO | REGISTRAR não cabe nos 32 px; redesenhado pelo port, 21/12 |
 | Lv (símbolo de nível das telas GBA) | Nv | NÍVEL (NV.) é o oficial; no símbolo de um caractere o ponto não cabe, como o "Lv" do inglês não tem; 19/12 |
 
 ## Nomes de itens

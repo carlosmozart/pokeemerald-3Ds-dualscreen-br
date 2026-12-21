@@ -459,10 +459,12 @@ O maior volume do projeto, sem equivalente no wiki.
             aba da tela de POKéBLOCK, os sabores na etiqueta das FRUTAS,
             FICHAS na roleta, MACIEZ no estojo de POKéBLOCK, SUBIU e CAIU
             ao dar um e o JÁ! do misturador. Nos textos, PICANTE no lugar
-            de APIM.
-      - Adiado (21/12): o caça-níqueis, pouco usado. Também seguem em
-        inglês, em desenhos: os botões do teclado de nomes, a apresentação dos
-        concursos, o FRONTIER PASS, a FALA FÁCIL e o bate-papo.
+            de APIM. Também em desenho: os botões do teclado de nomes, a
+            apresentação dos concursos, o PASSE DA FRONTEIRA e o mapa dele,
+            VOLTAR e SAIR do torneio da CÚPULA, a FALA FÁCIL e o bate-papo.
+      - Adiado (21/12): o caça-níqueis, pouco usado. Também segue em
+        inglês a miniatura do CARTÃO DE TREINADOR no PASSE DA FRONTEIRA,
+        com letras de 5 px.
       - Fica como está (21/12): a janela de atributos na subida de nível,
         na posição do jogo original.
       - Adiada (20/12): a caixa de texto da batalha na largura do painel. O

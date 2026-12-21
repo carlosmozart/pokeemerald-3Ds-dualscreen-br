@@ -22,6 +22,16 @@ Anote numa foto o que estiver errado.
 - [ ] **Usar um POKéBLOCK** (quando tiver um): o mesmo gráfico, a aba
       CONDIÇÃO e SUBIU em cada condição que aumentar.
 - [ ] **SALÃO DE JOGOS de MAUVILLE → roleta**: FICHAS no lugar de CREDIT.
+- [ ] **Dar apelido a um POKéMON** (tela clássica): ABC, abc e 123!? no
+      botão de SELECT, e VOLTAR no botão B.
+- [ ] **FALA FÁCIL** (perfil, entrevista ou carta): MODO A-Z, MODO GRUPO,
+      APAGAR e VOLTAR.
+- [ ] **Concurso, na apresentação** (quando liberar): a categoria, APELO,
+      ATRAP., APLAUSOS e PRÓX. VEZ.
+- [ ] **PASSE DA FRONTEIRA** (pós-jogo): o título, VOLTAR e FRONTEIRA DE
+      BATALHA no mapa; na CÚPULA, VOLTAR e SAIR na tabela do torneio.
+- [ ] **Bate-papo da SALA UNIÃO** (precisa de dois consoles): VOLTAR,
+      TROCAR, ENVIAR e REGISTRO.
 - [ ] **Versão 0.6.1** nas opções.
 
 ## Logo ao abrir (qualquer ponto do jogo)
