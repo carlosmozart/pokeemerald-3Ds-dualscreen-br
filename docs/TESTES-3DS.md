@@ -9,21 +9,25 @@ Anote numa foto o que estiver errado.
 
 ## Logo ao abrir (qualquer ponto do jogo)
 
-- [ ] **Equipe** (menu START → POKéMON): o nível de cada POKéMON aparece
+- [x] **Equipe** (menu START → POKéMON): o nível de cada POKéMON aparece
       como "Nv" e não "Lv", sem cortar o número.
-- [ ] **Resumo** de um POKéMON: "Nv" ao lado do nome.
-- [ ] **Cartão de treinador clássico**: "Nº ID 08106", com espaço antes do
+- [x] **Resumo** de um POKéMON: "Nv" ao lado do nome.
+- [x] **Cartão de treinador clássico**: "Nº ID 08106", com espaço antes do
       número.
-- [ ] **Cartão de treinador do menu novo (HD)**: o "Nº ID" continua certo.
-- [ ] **POKéNAV → CONDIÇÃO → equipe**: "Nv" na lista.
+- [x] **Cartão de treinador do menu novo (HD)**: o "Nº ID" continua certo.
+- [x] **POKéNAV → CONDIÇÃO → equipe**: "Nv" na lista.
+
+Visto nas fotos de 21/12. Achado nelas: no gráfico de CONDIÇÃO do POKéNAV,
+COOL, BEAUTY, CUTE, SMART e TOUGH ainda estão em inglês. São parte do
+desenho (`graphics/pokenav/condition/graph.png`), não texto.
 
 ## Em qualquer CENTRO POKéMON
 
-- [ ] **PC → ORGANIZAR CAIXAS**: "Nv" no POKéMON selecionado, à esquerda.
+- [x] **PC → ORGANIZAR CAIXAS**: "Nv" no POKéMON selecionado, à esquerda.
 
 ## Nas batalhas a caminho de MAUVILLE (ROTA 110, treinadores, GINÁSIO)
 
-- [ ] **Quadro de cada POKéMON** na tela de cima: "Nv" com dois dígitos
+- [x] **Quadro de cada POKéMON** na tela de cima: "Nv" com dois dígitos
       (Nv12, Nv25) cabe sem encostar na borda.
 - [ ] O mesmo no **modo GBA** e no **modo HD** (se você alterna nas
       opções).
