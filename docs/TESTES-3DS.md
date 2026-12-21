@@ -47,6 +47,14 @@ Anote numa foto o que estiver errado.
 - [ ] **NOMES DOS NPCS, os casos**: a etiqueta muda quando outro personagem
       fala, some com a caixa e não aparece em quem não tem nome nem em
       "… recebeu…". Olhar também com SIM/NÃO aberto e no modo HD.
+- [ ] **OPÇÕES → MUNDO → GOLPES → RELEMBRAR GOLPES** (vem desligada):
+      ligar e abrir o menu de um POKéMON que já esqueceu algum golpe:
+      RELEMBRAR antes de VOLTAR, na interface HD e no menu clássico.
+- [ ] **RELEMBRAR, a tela**: escolher um golpe, trocar por outro e conferir
+      no RESUMO; na HD, o jogo volta ao mapa, com a tela de cima normal; no
+      menu clássico, volta para a equipe. Repetir desistindo com B.
+- [ ] **ESQUECER MOS** (mesma aba, vem desligada): trocar um golpe de MO por
+      outro, com uma MT e ao subir de nível; desligada, o jogo recusa.
 - [ ] **Versão 0.6.1** nas opções.
 
 ## Logo ao abrir (qualquer ponto do jogo)

@@ -473,6 +473,11 @@ O maior volume do projeto, sem equivalente no wiki.
         início: o nome de quem fala em uma etiqueta acima da caixa de texto,
         e não no começo da fala; só os personagens que têm nome no jogo.
         Função nova: consultar o autor antes do PR.
+      - Também para a próxima build de teste (21/12), sem PR e para todos os
+        idiomas: RELEMBRAR GOLPES (a lista do NPC de FALLARBOR no menu do
+        POKéMON, sem ESCAMA CORAÇÃO) e ESQUECER MOS (patch `0113`),
+        desligadas de início, na aba nova MUNDO → GOLPES. Funções novas:
+        consultar o autor antes do PR.
       - Adiado (21/12): o caça-níqueis, pouco usado. Também segue em
         inglês a miniatura do CARTÃO DE TREINADOR no PASSE DA FRONTEIRA,
         com letras de 5 px.
