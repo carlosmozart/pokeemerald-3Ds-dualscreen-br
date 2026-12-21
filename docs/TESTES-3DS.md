@@ -41,6 +41,12 @@ Anote numa foto o que estiver errado.
 - [ ] **MUDANÇAS ATRIB., em batalha**: depois de um golpe que mude
       atributos, o atributo e o número no menu (os do inimigo em cima, os do
       seu POKéMON no meio); some quando ele é trocado.
+- [ ] **OPÇÕES → MUNDO → CAMPO → NOMES DOS NPCS** (vem desligada): ligar e
+      falar com a MAMÃE, o PROF. BIRCH ou WALLY: o nome em uma etiqueta
+      acima da caixa, à esquerda, e não no começo da fala.
+- [ ] **NOMES DOS NPCS, os casos**: a etiqueta muda quando outro personagem
+      fala, some com a caixa e não aparece em quem não tem nome nem em
+      "… recebeu…". Olhar também com SIM/NÃO aberto e no modo HD.
 - [ ] **Versão 0.6.1** nas opções.
 
 ## Logo ao abrir (qualquer ponto do jogo)
