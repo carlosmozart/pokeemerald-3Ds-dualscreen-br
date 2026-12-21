@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- NPC NAMES (OPTIONS > WORLD > FIELD, off by default): the name of the
+  character who is talking is on a tag over the message box instead of at the
+  start of the text, and changes with the speaker. Only characters the game
+  names; not in the Japanese game.
 - Luma3DS's Rosalina menu no longer freezes a New 3DS when it closes: the
   voxel world's builder runs on the console's third core. On an Old 3DS it
   stays on the system core, where it keeps up with the bike, and closing
