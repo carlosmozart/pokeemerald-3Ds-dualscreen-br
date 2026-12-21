@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- MOVE EFFECT (OPTIONS > WORLD > HELPERS, off by default): in battle each
+  move's plate shows what the foe's types multiply its damage by (×2, ×1/2,
+  ×0...), and in a double battle the target choice shows it for each foe.
+  Only for species already caught; an ability counts once it is known.
+- STAT CHANGES (OPTIONS > WORLD > HELPERS, off by default): the battle menu
+  lists the stats raised or lowered so far, the foe's and your Pokémon's.
 - Luma3DS's Rosalina menu no longer freezes a New 3DS when it closes: the
   voxel world's builder runs on the console's third core. On an Old 3DS it
   stays on the system core, where it keeps up with the bike, and closing
