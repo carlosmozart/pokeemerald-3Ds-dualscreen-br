@@ -7,6 +7,20 @@ da sua autorização.
 Os itens seguem a ordem do jogo, a partir da ida ao 3º ginásio (MAUVILLE).
 Anote numa foto o que estiver errado.
 
+## Na próxima build (ainda não compilada)
+
+- [ ] **BOLSA → MTs E MOs → usar uma MT** (menu HD): "Ela tem o golpe…"
+      sozinho na caixa; depois do toque, "Ensinar … a um POKéMON?" inteiro,
+      com SIM/NÃO.
+- [ ] **BOLSA → FRUTAS → ver a etiqueta**: PICANTE, SECO, DOCE, AMARGO e
+      AZEDO, cada um dentro do seu círculo.
+- [ ] **POKéNAV → CONDIÇÃO → equipe**: ESTILO, BELEZA, FOFURA, ESPERTEZA e
+      FORÇA em volta do gráfico.
+- [ ] **Usar um POKéBLOCK** (quando tiver um): o mesmo gráfico e a aba
+      CONDIÇÃO.
+- [ ] **SALÃO DE JOGOS de MAUVILLE → roleta**: FICHAS no lugar de CREDIT.
+- [ ] **Versão 0.6.1** nas opções.
+
 ## Logo ao abrir (qualquer ponto do jogo)
 
 - [x] **Equipe** (menu START → POKéMON): o nível de cada POKéMON aparece
@@ -18,8 +32,8 @@ Anote numa foto o que estiver errado.
 - [x] **POKéNAV → CONDIÇÃO → equipe**: "Nv" na lista.
 
 Visto nas fotos de 21/12. Achado nelas: no gráfico de CONDIÇÃO do POKéNAV,
-COOL, BEAUTY, CUTE, SMART e TOUGH ainda estão em inglês. São parte do
-desenho (`graphics/pokenav/condition/graph.png`), não texto.
+COOL, BEAUTY, CUTE, SMART e TOUGH em inglês (parte do desenho, não texto).
+Já redesenhado para a próxima build.
 
 ## Em qualquer CENTRO POKéMON
 
@@ -31,7 +45,8 @@ desenho (`graphics/pokenav/condition/graph.png`), não texto.
       (Nv12, Nv25) cabe sem encostar na borda.
 - [ ] O mesmo no **modo GBA** e no **modo HD** (se você alterna nas
       opções).
-- [ ] **Tela de baixo na batalha**: os níveis da equipe com "Nv".
+- [x] **Tela de baixo na batalha**: os níveis da equipe com "NV", como o
+      "LV" do menu HD em inglês.
 - [ ] **Vídeo, no modo 2D (sem o voxel)**: o começo de uma batalha
       selvagem e um POKéMON derrotado. Serve para achar a causa do quadro
       de PS que se adianta e do resto de imagem no canto direito.
@@ -43,7 +58,7 @@ desenho (`graphics/pokenav/condition/graph.png`), não texto.
 - [ ] **Evolução que quer aprender um golpe com quatro já conhecidos**
       (GROVYLE, COMBUSKEN, MARSHTOMP e outros): o SIM/NÃO de esquecer um
       golpe aparece como botões na tela de toque, e não nas duas telas.
-- [ ] **Subida de nível na batalha**: a janela de atributos continua
+- [x] **Subida de nível na batalha**: a janela de atributos continua
       inteira.
 
 ## Depois do 3º ginásio

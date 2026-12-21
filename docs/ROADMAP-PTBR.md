@@ -449,7 +449,21 @@ O maior volume do projeto, sem equivalente no wiki.
       evolução, que já usa o toque mas ainda não foi visto no 3DS.
       - [ ] Em teste na `teste-local7` (20/12), ainda sem PR: o "Lv" das
             telas GBA desenhado como "Nv" nas cinco fontes (patch 0112 e o
-            port) e o espaço em "Nº ID " no cartão clássico.
+            port) e o espaço em "Nº ID " no cartão clássico. Vistos no 3DS
+            em 21/12.
+      - [ ] Prontos para a próxima build de teste (21/12), ainda sem PR: a
+            mensagem de MT da BOLSA da tela de baixo, uma página por vez e
+            na largura da caixa (issue
+            [#354](https://github.com/ZallaxDev/emerald-3ds/issues/354) do
+            port), e, redesenhados em português, o gráfico de CONDIÇÃO, a
+            aba da tela de POKéBLOCK, os sabores na etiqueta das FRUTAS e
+            FICHAS na roleta.
+      - Adiado (21/12): o caça-níqueis, pouco usado. Também seguem em
+        inglês, em desenhos: o estojo de POKéBLOCK (FEEL), o START do
+        misturador, os botões do teclado de nomes, a apresentação dos
+        concursos, o FRONTIER PASS, a FALA FÁCIL e o bate-papo.
+      - Fica como está (21/12): a janela de atributos na subida de nível,
+        na posição do jogo original.
       - Adiada (20/12): a caixa de texto da batalha na largura do painel. O
         port copia a janela de 208 px do jogo e as quebras vêm prontas;
         ocupar os 400 px pede que o port desenhe a mensagem por conta

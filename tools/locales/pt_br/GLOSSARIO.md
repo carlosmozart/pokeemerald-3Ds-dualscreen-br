@@ -215,6 +215,8 @@ Os nomes dos POKéMON não se traduzem.
 | Trainer Card | CARTÃO DE TREINADOR | título do cartão, redesenhado; no cabeçalho HD, CARTÃO TREIN. (conferir o oficial no Bulbapedia) |
 | Area Unknown (área da POKéDEX) | ÁREA DESCONHECIDA | no quadro GBA só cabe DESCONHECIDA (76 px), 17/12 |
 | Close Box / Party Pokémon / Pkmn Data (PC) | FECHAR CAIXA / EQUIPE / DADOS | botões e título do PC, redesenhados; CANCEL é VOLTAR, como nos menus, 17/12 |
+| Spicy / Dry / Sweet / Bitter / Sour (etiqueta das FRUTAS) | PICANTE / SECO / DOCE / AMARGO / AZEDO | redesenhados pelo port em letras de 4 px, dentro do círculo de 32 px; os mesmos sabores das descrições das FRUTAS, 21/12. No menu de POKéBLOCK (`strings.c`) o primeiro ainda é APIM. |
+| Credit (roleta) | FICHAS | o rótulo sobre as fichas do jogador, redesenhado pelo port, 21/12 |
 | Lv (símbolo de nível das telas GBA) | Nv | NÍVEL (NV.) é o oficial; no símbolo de um caractere o ponto não cabe, como o "Lv" do inglês não tem; 19/12 |
 
 ## Nomes de itens
@@ -319,5 +321,7 @@ FITAS, as condições, EQUIPE, BUSCAR; no mapa, MAPA (MAPA DE HOENN não cabe
 nos 56 px), VISÃO GERAL (FULL VIEW) e AMPLIADO (ZOOM VIEW). Legenda do mapa
 ampliado: CENTRO POKéMON, POKé MART, GINÁSIO POKéMON, TENDA DE BATALHA,
 CONCURSO POKéMON (SALÃO DE CONCURSOS não cabe). Tela de condição: SAIR
-(CANCEL; VOLTAR não cabe nos 18 px). O cabeçalho POKéNAV / POKéMON
+(CANCEL; VOLTAR não cabe nos 18 px); no gráfico, ESTILO, BELEZA, FOFURA,
+ESPERTEZA e FORÇA, também na tela de usar POKéBLOCK, que tem a aba
+CONDIÇÃO (21/12). O cabeçalho POKéNAV / POKéMON
 NAVIGATOR fica.
