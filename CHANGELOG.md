@@ -8,6 +8,10 @@
   Only for species already caught; an ability counts once it is known.
 - STAT CHANGES (OPTIONS > WORLD > HELPERS, off by default): the battle menu
   lists the stats raised or lowered so far, the foe's and your Pokémon's.
+- NPC NAMES (OPTIONS > WORLD > FIELD, off by default): the name of the
+  character who is talking is on a tag over the message box instead of at the
+  start of the text, and changes with the speaker. Only characters the game
+  names; not in the Japanese game.
 
 ## 0.6.1 — 2026-12-19
 
