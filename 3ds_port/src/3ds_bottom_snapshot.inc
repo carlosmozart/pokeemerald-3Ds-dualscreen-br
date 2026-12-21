@@ -1218,6 +1218,7 @@ static void Snapshot(ViewState *s, u8 mode, u8 pressed)
             s->quickBall = CtrBattle_QuickBallItem();
         if (s->quickBall != ITEM_NONE)
             s->quickBallCount = CountTotalItemQuantityInBag(s->quickBall);
+        SnapshotStages(s, b);
         break;
     }
     case MODE_BATTLE_MOVE:
@@ -1227,6 +1228,7 @@ static void Snapshot(ViewState *s, u8 mode, u8 pressed)
         s->battler = b;
         s->cursor = sMoveCancel ? MAX_MON_MOVES : gMoveSelectionCursor[b];
         memcpy(&s->moves4, &gBattleBufferA[b][4], sizeof(s->moves4));
+        SnapshotMoveEffects(s, b);
         break;
     }
     case MODE_BATTLE_TARGET:
@@ -1236,6 +1238,7 @@ static void Snapshot(ViewState *s, u8 mode, u8 pressed)
         s->battler = b;
         s->cursor = TargetPlate(gMultiUsePlayerCursor);
         SnapshotTargets(s, b);
+        SnapshotTargetEffects(s, b);
         break;
     }
     case MODE_BATTLE_INFO:
