@@ -456,11 +456,12 @@ O maior volume do projeto, sem equivalente no wiki.
             na largura da caixa (issue
             [#354](https://github.com/ZallaxDev/emerald-3ds/issues/354) do
             port), e, redesenhados em português, o gráfico de CONDIÇÃO, a
-            aba da tela de POKéBLOCK, os sabores na etiqueta das FRUTAS e
-            FICHAS na roleta.
+            aba da tela de POKéBLOCK, os sabores na etiqueta das FRUTAS,
+            FICHAS na roleta, MACIEZ no estojo de POKéBLOCK, SUBIU e CAIU
+            ao dar um e o JÁ! do misturador. Nos textos, PICANTE no lugar
+            de APIM.
       - Adiado (21/12): o caça-níqueis, pouco usado. Também seguem em
-        inglês, em desenhos: o estojo de POKéBLOCK (FEEL), o START do
-        misturador, os botões do teclado de nomes, a apresentação dos
+        inglês, em desenhos: os botões do teclado de nomes, a apresentação dos
         concursos, o FRONTIER PASS, a FALA FÁCIL e o bate-papo.
       - Fica como está (21/12): a janela de atributos na subida de nível,
         na posição do jogo original.

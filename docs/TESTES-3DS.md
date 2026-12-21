@@ -16,8 +16,11 @@ Anote numa foto o que estiver errado.
       AZEDO, cada um dentro do seu círculo.
 - [ ] **POKéNAV → CONDIÇÃO → equipe**: ESTILO, BELEZA, FOFURA, ESPERTEZA e
       FORÇA em volta do gráfico.
-- [ ] **Usar um POKéBLOCK** (quando tiver um): o mesmo gráfico e a aba
-      CONDIÇÃO.
+- [ ] **Misturador de FRUTAS** (salões de concurso): JÁ! depois de 3, 2, 1.
+- [ ] **Estojo de POKéBLOCK**: PICANTE inteiro na lista de sabores e MACIEZ
+      ao lado do número.
+- [ ] **Usar um POKéBLOCK** (quando tiver um): o mesmo gráfico, a aba
+      CONDIÇÃO e SUBIU em cada condição que aumentar.
 - [ ] **SALÃO DE JOGOS de MAUVILLE → roleta**: FICHAS no lugar de CREDIT.
 - [ ] **Versão 0.6.1** nas opções.
 
