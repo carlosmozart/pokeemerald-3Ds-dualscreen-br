@@ -12,6 +12,13 @@
   character who is talking is on a tag over the message box instead of at the
   start of the text, and changes with the speaker. Only characters the game
   names; not in the Japanese game.
+- RELEARN MOVES (OPTIONS > WORLD > MOVES, off by default): RELEARN in the
+  menu of a Pokémon with forgotten level-up moves opens the Move Relearner's
+  list, with no Heart Scale, and goes back to the party, or to the
+  field when the party menu is on the bottom screen. Not in the battle
+  facilities' challenges nor with other players.
+- FORGET HMS (OPTIONS > WORLD > MOVES, off by default): a new move can take
+  an HM move's place without the Move Deleter.
 
 ## 0.6.1 — 2026-12-19
 

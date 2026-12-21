@@ -558,6 +558,11 @@ VERIFY_HOST_CHECKS += verify-npc-names
 verify-npc-names:
 	HOSTCC="$(HOSTCC)" "$(PYTHON)" -B tests/npc_names_test.py --tree "$(ROOT)"
 
+VERIFY_HOST_CHECKS += verify-relearn-moves
+.PHONY: verify-relearn-moves
+verify-relearn-moves:
+	HOSTCC="$(HOSTCC)" "$(PYTHON)" -B tests/relearn_moves_test.py --tree "$(ROOT)"
+
 VERIFY_HOST_CHECKS += verify-pak
 .PHONY: verify-pak
 verify-pak: build/pak_test.exe tests/make_test_pak.py
