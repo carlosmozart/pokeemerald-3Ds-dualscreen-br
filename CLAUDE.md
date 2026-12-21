@@ -57,28 +57,33 @@ encontro, e os ganchos de `.claude/settings.json` cuidam da rotina:
 
 Para não pisar no trabalho do outro PC:
 
-- **Patches novos**: antes de escolher o número, rode
-  `python tools/sync_pcs.py start` e use o próximo número livre em
-  `patches/pokeemerald/`; faça o commit e o push do patch logo em seguida,
-  para o número ficar reservado.
+- **Patches novos do port** nascem em `E:\GitHub\emerald3ds-dev`, o clone do
+  port original, com o próximo número livre em `patches/pokeemerald/` de lá.
+  Se o PC não tiver essa pasta, pergunte ao usuário antes de criar um patch.
+- **O catálogo existe nos dois repositórios**: uma mudança em
+  `tools/locales/pt_br/` daqui precisa ser feita também no `emerald3ds-dev`.
+- **PRs ao port original** (`ZallaxDev/emerald-3ds`): nunca abra nem atualize
+  um sem o usuário testar a build no 3DS e autorizar. Até lá, só commits
+  locais no `emerald3ds-dev`.
 - **Divida o trabalho por arquivo do catálogo** (um PC nos mapas, o outro
   em `src/strings.c.txt`, por exemplo). Dois PCs editando o mesmo arquivo
   de catálogo geram conflito.
 - **Decisões** (glossário, roadmap) entram num commit próprio e são
   enviadas na hora, antes de traduzir com base nelas.
 - **Roadmap: cada PC só edita a sua fase** em `docs/ROADMAP-PTBR.md` e na
-  cópia interativa: o PC dos menus, a Fase 6; o PC dos mapas, a Fase 7.
+  cópia interativa: o PC dos menus, a Fase 6; o PC dos mapas, a Fase 7; o
+  PC que cuida dos PRs ao port original, a Fase 9.
   Os dois PCs marcando o roadmap a cada lote, em linhas vizinhas, geraram
   conflitos. Mudança em outra fase (uma decisão, um risco), num commit
   próprio e combinada com o usuário.
 
-**Divisão atual** (09/10/2026, revista no mesmo dia e de novo com os treinadores e os `data/scripts` para o PC dos mapas; o usuário diz qual PC é qual ao abrir a
-sessão, ou pergunte):
+**Divisão atual** (o usuário diz qual PC é qual ao abrir a sessão, ou
+pergunte):
 
 | PC | Fica com | Arquivos do catálogo |
 |---|---|---|
-| Menus | Os menus e mensagens de `src/strings.c`, incluindo os textos da tela da POKéDEX (busca, ordem, HT/WT), que também estão nele | `src/strings.c.txt` |
-| Mapas | Os diálogos dos mapas (todos os `data/maps` com texto ficaram prontos em 09/10, com a FRONTEIRA DE BATALHA); agora as falas de mundo fora dos mapas: os treinadores comuns, a ZONA DE SAFÁRI e os scripts compartilhados (LIQUIDIFICADOR, CENTRO DE CUIDADOS, homem de MAUVILLE, moça de LILYCOVE, salão de concursos, BASES SECRETAS, árvores de FRUTA, golpes de campo…), prontos em 09/10; agora os `data/text` que não estavam em nenhuma fase: TENDA DE BATALHA, FRUTAS, tutores de golpes, LOTERIA, mestre do LIQUIDIFICADOR, CAVERNA SHOAL, bilhetes de evento, móveis e mistura de registros | `data/maps/<Mapa>/scripts.inc.txt`, `data/scripts/*.inc.txt` e, em `data/text/`: `trainers`, `battle_tent`, `berries`, `move_tutors`, `lottery_corner`, `blend_master`, `shoal_cave`, `event_ticket_1`, `event_ticket_2`, `check_furniture`, `record_mix`, e também `tv` e `match_call` e, da FRONTEIRA, `apprentice`, `battle_dome` e `frontier_brain`, passados da Fase 6 em 09/10; e o resto de `data/text` (`contest_strings`, `contest_painting`, `contest_link`, `cable_club`, `secret_base_trainers`, `trick_house_mechadolls`, `pokedex_rating`, `mauville_man`, `pokemon_news`, `questionnaire`, `abnormal_weather`), também passado em 09/10: e, em 09/10, também o resto de `src/strings.c`, a pedido do usuário (o outro PC só volta à noite: antes de editar `src/strings.c.txt` nele, rode `sync_pcs.py start` e combine com o usuário) (`.inc.txt`) |
+| Menus | Textos comuns de sistema | Em `data/text/`: `save`, `pc`, `surf`, `pc_transfer` e `obtain_item` (`.inc.txt`). Antes de editar `src/strings.c.txt`, rode `sync_pcs.py start` e combine com o usuário |
+| Mapas | Diálogos, scripts, menus e o resto dos textos | `src/strings.c.txt`, `data/maps/<Mapa>/scripts.inc.txt`, `data/scripts/*.inc.txt` e os demais `data/text/*.inc.txt` |
 
 Ao terminar uma parte, combine a próxima com o usuário e atualize esta
 tabela num commit próprio.
