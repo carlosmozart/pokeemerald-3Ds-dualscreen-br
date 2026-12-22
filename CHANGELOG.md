@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- MOVE EFFECT (OPTIONS > WORLD > HELPERS, off by default): in battle each
+- MOVE EFFECT (OPTIONS > WORLD > MOVES, off by default): in battle each
   move's plate tells how it does against the foe, in the words the games have
   used since the seventh generation (SUPER EFFECTIVE, EFFECTIVE, NOT VERY
   EFFECTIVE, NO EFFECT); in a double battle there is one label for each foe,
@@ -10,6 +10,9 @@
   an ability counts once it is known.
 - STAT CHANGES (OPTIONS > WORLD > HELPERS, off by default): the battle menu
   lists the stats raised or lowered so far, the foe's and your Pokémon's.
+- WEATHER, TURNS (OPTIONS > WORLD > HELPERS, off by default): the battle menu
+  shows the weather and each side's REFLECT, LIGHT SCREEN, SAFEGUARD, SPIKES
+  and MIST with the turns (or layers) left. Not in link battles.
 - NPC NAMES (OPTIONS > WORLD > FIELD, off by default): the name of the
   character who is talking is on a tag over the message box instead of at the
   start of the text, and changes with the speaker. Only characters the game
