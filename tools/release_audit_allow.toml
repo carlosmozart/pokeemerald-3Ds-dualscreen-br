@@ -36,7 +36,9 @@ paths = [
 paths = ["tools/release_audit.py"]
 
 [skip]
-globs = []
+# The hooks that keep the two PCs' copies in step (tools/sync_pcs.py): this
+# fork's own, never in a release.
+globs = [".claude/settings.json"]
 
 [runtime]
 # The builder's PyInstaller runtime: Python, Tcl/Tk, Pillow and their DLLs,

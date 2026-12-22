@@ -265,6 +265,8 @@ diria (“É super efetivo!”, “Não é muito efetivo…”, “Acerto críti
 
 - O POKéMON do oponente: “ZIGZAGOON selvagem”, “POLIWAG inimigo” (sufixo,
   patch 0041). Os POKéMON são tratados no masculino (o POKéMON).
+- Etiquetas da opção EFICÁCIA: SUPER EFETIVO, EFETIVO, POUCO EFETIVO e NÃO
+  AFETA, as palavras das mensagens acima (22/12).
 - O lado de cada um: “a equipe aliada” / “a equipe inimiga”.
 - Posse: “ATAQUE de MUDKIP”, “INTIMIDAÇÃO de GYARADOS” (a coisa antes do dono).
 - Atributos nas mensagens: PS, ATAQUE, DEFESA, VELOC., AT. ESP., DEF. ESP.,

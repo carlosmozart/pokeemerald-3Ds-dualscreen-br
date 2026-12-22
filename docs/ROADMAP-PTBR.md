@@ -464,10 +464,15 @@ O maior volume do projeto, sem equivalente no wiki.
             VOLTAR e SAIR do torneio da CÚPULA, a FALA FÁCIL e o bate-papo.
       - Também para a próxima build de teste (21/12), sem PR e para todos os
         idiomas: duas opções novas na batalha, desligadas de início:
-        EFICÁCIA (×2, ×1/2, ×0… em cada golpe, só contra espécies já
-        capturadas) e MUDANÇAS ATRIB. (os atributos que subiram ou caíram,
+        EFICÁCIA (SUPER EFETIVO, EFETIVO, POUCO EFETIVO ou NÃO AFETA em
+        cada golpe, como nos jogos desde a 7ª geração: só contra espécies já
+        enfrentadas e, em dupla, uma etiqueta por inimigo) e MUDANÇAS ATRIB. (os atributos que subiram ou caíram,
         no menu da batalha). Por serem funções novas, consultar o autor
         antes do PR.
+      - [ ] Corrigido em 22/12 com as fotos da `teste-local8`, sem PR: o menu
+            do PC nas duas telas ao sair das caixas (e os outros menus
+            recriados na volta ao mapa), o título de RELEMBRAR sob as setas
+            e VOLTAR no botão de cancelar da tela de baixo.
       - Também para a próxima build de teste (21/12), sem PR e para todos os
         idiomas menos o japonês: a opção NOMES DOS NPCS, desligada de
         início: o nome de quem fala em uma etiqueta acima da caixa de texto,

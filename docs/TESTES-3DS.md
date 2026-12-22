@@ -7,6 +7,22 @@ da sua autorização.
 Os itens seguem a ordem do jogo, a partir da ida ao 3º ginásio (MAUVILLE).
 Anote numa foto o que estiver errado.
 
+## Correções para a próxima build (22/12, ainda não compiladas)
+
+- [ ] **CENTRO POKéMON → PC → entrar nas caixas e sair**: o menu (RETIRAR,
+      DEPOSITAR…) só na tela de baixo; em cima, só a descrição.
+- [ ] **O mesmo em outros menus**: PC do quarto → ITENS → guardar um item e
+      voltar; POKé MART → comprar e voltar; estojo de POKéBLOCK → escolher um.
+- [ ] **Botão de cancelar desses menus**: VOLTAR, e não CANCELAR.
+- [ ] **RELEMBRAR**: o título é BATALHA (e CONCURSO, com ← ou →), livre das
+      setas vermelhas.
+- [ ] **EFICÁCIA, em palavras**: SUPER EFETIVO, EFETIVO, POUCO EFETIVO ou
+      NÃO AFETA na borda de cima de cada golpe, sem cobrir o nome.
+- [ ] **EFICÁCIA, em dupla**: duas etiquetas por golpe, uma para cada
+      inimigo (a da esquerda é a do inimigo da esquerda na escolha do alvo).
+- [ ] **EFICÁCIA, espécie nova**: nada na primeira batalha contra ela; na
+      segunda, aparece, mesmo sem ter capturado.
+
 ## Novidades da teste-local8
 
 - [ ] **BOLSA → MTs E MOs → usar uma MT** (menu HD): "Ela tem o golpe…"
@@ -34,20 +50,18 @@ Anote numa foto o que estiver errado.
       TROCAR, ENVIAR e REGISTRO.
 - [ ] **OPÇÕES → MUNDO → AJUDAS**: ligar EFICÁCIA e MUDANÇAS ATRIB. (vêm
       desligadas); o **?** de cada uma explica o que faz.
-- [ ] **EFICÁCIA, em batalha → LUTAR**: ×2, ×4, ×1/2, ×1/4, ×0 ou ×1 no
-      canto de cada golpe de dano, contra uma espécie já capturada; nada
-      contra uma que você nunca capturou. Em batalha dupla, também na
-      escolha do alvo.
-- [ ] **MUDANÇAS ATRIB., em batalha**: depois de um golpe que mude
+- [x] **EFICÁCIA, em batalha → LUTAR** (visto em 22/12): ×4, ×1, ×1/2 e
+      ×1/4 no canto dos golpes. Muda na próxima build: ver as correções acima.
+- [x] **MUDANÇAS ATRIB., em batalha**: depois de um golpe que mude
       atributos, o atributo e o número no menu (os do inimigo em cima, os do
       seu POKéMON no meio); some quando ele é trocado.
-- [ ] **OPÇÕES → MUNDO → CAMPO → NOMES DOS NPCS** (vem desligada): ligar e
+- [x] **OPÇÕES → MUNDO → CAMPO → NOMES DOS NPCS** (visto com MAY; vem desligada): ligar e
       falar com a MAMÃE, o PROF. BIRCH ou WALLY: o nome em uma etiqueta
       acima da caixa, à esquerda, e não no começo da fala.
 - [ ] **NOMES DOS NPCS, os casos**: a etiqueta muda quando outro personagem
       fala, some com a caixa e não aparece em quem não tem nome nem em
       "… recebeu…". Olhar também com SIM/NÃO aberto e no modo HD.
-- [ ] **OPÇÕES → MUNDO → GOLPES → RELEMBRAR GOLPES** (vem desligada):
+- [x] **OPÇÕES → MUNDO → GOLPES → RELEMBRAR GOLPES** (visto na HD; vem desligada):
       ligar e abrir o menu de um POKéMON que já esqueceu algum golpe:
       RELEMBRAR antes de VOLTAR, na interface HD e no menu clássico.
 - [ ] **RELEMBRAR, a tela**: escolher um golpe, trocar por outro e conferir

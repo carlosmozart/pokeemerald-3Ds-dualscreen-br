@@ -1,8 +1,15 @@
 name: CI
 
+# Not for a push that only changes documents: nothing here checks them. A newer
+# push to the same branch takes the place of the run before.
 on:
   push:
+    paths-ignore: ["docs/**", "**/*.md", ".claude/**"]
   pull_request:
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   audit-and-python:
