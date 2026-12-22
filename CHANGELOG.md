@@ -22,6 +22,20 @@
   list, with no Heart Scale, and goes back to the party, or to the
   field when the party menu is on the bottom screen. Not in the battle
   facilities' challenges nor with other players.
+- SORT BAG (OPTIONS > GENERAL > MENUS, off by default): START, or a button on
+  the bottom screen, puts the ITEMS, POKé BALLS or KEY ITEMS pocket in order:
+  by type, and by name the next time.
+- MORE REGISTERED (OPTIONS > GENERAL > MENUS, off by default): up to four key
+  items registered. With more than one, Y (SELECT) opens a menu of them,
+  buttons on the bottom screen. They are kept in the save.
+- RENAME POKéMON (OPTIONS > GENERAL > MENUS, off by default): RENAME in a
+  Pokémon's menu opens the nickname keyboard. Not for traded Pokémon, eggs, nor
+  in the battle facilities' challenges.
+- NO FIELD POISON (OPTIONS > GAME > RULES, off by default): a poisoned Pokémon
+  loses no HP while walking. The battle facilities keep the original rule.
+- SWAP ON CATCH (OPTIONS > GAME > RULES, off by default): with a full party, a
+  catch asks whether to send one of the party to the PC and keep the new one in
+  its place. Not one that holds MAIL, nor the only one with SURF or DIVE.
 - FORGET HMS (OPTIONS > WORLD > MOVES, off by default): a new move can take
   an HM move's place without the Move Deleter.
 - The PC's menu is no longer on both screens after the boxes are closed. The
