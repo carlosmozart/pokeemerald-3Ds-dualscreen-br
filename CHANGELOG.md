@@ -3,9 +3,11 @@
 ## Unreleased
 
 - MOVE EFFECT (OPTIONS > WORLD > HELPERS, off by default): in battle each
-  move's plate shows what the foe's types multiply its damage by (×2, ×1/2,
-  ×0...), and in a double battle the target choice shows it for each foe.
-  Only for species already caught; an ability counts once it is known.
+  move's plate tells how it does against the foe, in the words the games have
+  used since the seventh generation (SUPER EFFECTIVE, EFFECTIVE, NOT VERY
+  EFFECTIVE, NO EFFECT); in a double battle there is one label for each foe,
+  and the target choice has them too. Only for species met before the battle;
+  an ability counts once it is known.
 - STAT CHANGES (OPTIONS > WORLD > HELPERS, off by default): the battle menu
   lists the stats raised or lowered so far, the foe's and your Pokémon's.
 - NPC NAMES (OPTIONS > WORLD > FIELD, off by default): the name of the
