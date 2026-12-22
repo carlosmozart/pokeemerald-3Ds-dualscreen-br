@@ -1,13 +1,13 @@
-# Testes no 3DS: teste-local7
+# Testes no 3DS: teste-local8
 
-Build: `E:\GitHub\emerald3ds-dev\build\teste-local7.3dsx` (20/12/2026). Ela
-substitui a `teste-local6`. Nada disto tem PR ainda: só depois deste teste e
+Build: `E:\GitHub\emerald3ds-dev\build\teste-local8.3dsx` (21/12/2026). Ela
+substitui a `teste-local7`. Nada disto tem PR ainda: só depois deste teste e
 da sua autorização.
 
 Os itens seguem a ordem do jogo, a partir da ida ao 3º ginásio (MAUVILLE).
 Anote numa foto o que estiver errado.
 
-## Na próxima build (ainda não compilada)
+## Novidades da teste-local8
 
 - [ ] **BOLSA → MTs E MOs → usar uma MT** (menu HD): "Ela tem o golpe…"
       sozinho na caixa; depois do toque, "Ensinar … a um POKéMON?" inteiro,
@@ -69,7 +69,7 @@ Anote numa foto o que estiver errado.
 
 Visto nas fotos de 21/12. Achado nelas: no gráfico de CONDIÇÃO do POKéNAV,
 COOL, BEAUTY, CUTE, SMART e TOUGH em inglês (parte do desenho, não texto).
-Já redesenhado para a próxima build.
+Já redesenhado na `teste-local8`.
 
 ## Em qualquer CENTRO POKéMON
 
