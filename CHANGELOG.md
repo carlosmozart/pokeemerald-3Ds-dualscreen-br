@@ -19,6 +19,9 @@
   facilities' challenges nor with other players.
 - FORGET HMS (OPTIONS > WORLD > MOVES, off by default): a new move can take
   an HM move's place without the Move Deleter.
+- The PC's menu is no longer on both screens after the boxes are closed. The
+  same goes for every menu set up on the way back to the field (the PC's item
+  storage, the Hall of Fame's, the shop's) and for the POKéBLOCK CASE's.
 
 ## 0.6.1 — 2026-12-19
 
