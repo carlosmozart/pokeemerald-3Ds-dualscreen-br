@@ -1,13 +1,61 @@
-# Testes no 3DS: teste-local8
+# Testes no 3DS: teste-local9
 
-Build: `E:\GitHub\emerald3ds-dev\build\teste-local8.3dsx` (21/12/2026). Ela
-substitui a `teste-local7`. Nada disto tem PR ainda: só depois deste teste e
+Build: `E:\GitHub\emerald3ds-dev\build\teste-local9.3dsx` (22/12/2026). Ela
+substitui a `teste-local8`. Nada disto tem PR ainda: só depois deste teste e
 da sua autorização.
 
 Os itens seguem a ordem do jogo, a partir da ida ao 3º ginásio (MAUVILLE).
 Anote numa foto o que estiver errado.
 
-## Correções para a próxima build (22/12, ainda não compiladas)
+## Novidade da teste-local9: CLIMA E TURNOS
+
+- [ ] **OPÇÕES → MUNDO → AJUDAS**: ligar CLIMA E TURNOS (vem desligada) e ler
+      o **?**. EFICÁCIA passou para a aba GOLPES e continua como você deixou.
+- [ ] **Clima**: com chuva, sol, areia ou granizo, o nome e os turnos que
+      faltam (contando o atual) entre LUTAR e BOLSA; em vermelho no último.
+      Clima do mapa ou de habilidade aparece sem número, porque não acaba
+      sozinho.
+- [ ] **Efeitos de cada lado**: embaixo dos botões, INIMIGO e VOCÊ com
+      REFLETIR, TELA DE LUZ, SALVAGUARDA e NÉVOA (turnos) e TACHINHAS
+      (camadas, ×1 a ×3).
+- [ ] **Junto com MUDANÇAS ATRIB.**: as duas linhas do meio sem se cobrir e
+      sem cobrir os botões.
+- Para testar já: as MTs de DANÇA CHUVA, DIA DE SOL, REFLETIR ou TELA DE LUZ
+  (se ainda não tiver, TRAPAÇAS → ITENS dá uma; faça uma cópia do save antes).
+
+## Novidades da teste-local9: cinco opções das gerações novas
+
+Todas vêm desligadas. Antes de começar, faça uma cópia do save: a troca na
+captura e os itens registrados gravam nele.
+
+- [ ] **OPÇÕES → GERAL → MENUS**: ligar ORGANIZAR BOLSA, MAIS REGISTRADOS e
+      APELIDO NO MENU. **OPÇÕES → PARTIDA → REGRAS**: ligar MAPA SEM VENENO e
+      TROCA NA CAPTURA. Ler o **?** de cada uma.
+- [ ] **ORGANIZAR BOLSA**: na BOLSA aberta, o botão ORGANIZAR POR TIPO ao lado
+      da descrição (ou START); depois ele vira POR NOME. Os itens e as
+      quantidades continuam os mesmos. Em MTs e FRUTAS o botão não aparece.
+- [ ] **MAIS REGISTRADOS, na BOLSA**: registrar a bicicleta, a vara e outro
+      item-chave (até quatro): cada um mostra SELECT na lista. O quinto faz o
+      som de erro e não entra.
+- [ ] **MAIS REGISTRADOS, no mapa**: tocar no Y (ou apertar) abre os itens em
+      botões; escolher usa o item, VOLTAR devolve o controle. Com um só
+      registrado, ele é usado direto. Salvar, reabrir e ver se continuam lá.
+- [ ] **APELIDO NO MENU**: equipe → um POKéMON seu → APELIDO: o teclado abre,
+      o nome muda e a tela volta para a equipe. Sem APELIDO nos ovos e nos
+      recebidos em troca. Com três golpes de campo ou mais, pode não caber.
+- [ ] **APELIDO com os menus clássicos ligados**: o mesmo caminho.
+- [ ] **MAPA SEM VENENO**: com um POKéMON envenenado, andar: os PS não caem e
+      a tela não pisca. Em batalha o veneno continua.
+- [ ] **TROCA NA CAPTURA, equipe cheia**: depois da captura e antes do
+      apelido, "Trocar um POKéMON da equipe pelo que você capturou?" (começa
+      no NÃO). SIM mostra os seis com o nível; o escolhido vai para o PC e o
+      novo fica no lugar dele. Conferir a equipe e a caixa depois.
+- [ ] **TROCA NA CAPTURA, recusas**: NÃO ou VOLTAR mandam o novo para o PC,
+      como antes. Quem segura CARTA, ou é o único com SURFAR ou MERGULHO, não
+      pode ir, e a mensagem explica.
+- [ ] **TROCA NA CAPTURA, com o POKéMON que está lutando** e na ZONA DE SAFÁRI.
+
+## Correções da teste-local9
 
 - [ ] **CENTRO POKéMON → PC → entrar nas caixas e sair**: o menu (RETIRAR,
       DEPOSITAR…) só na tela de baixo; em cima, só a descrição.
@@ -48,10 +96,10 @@ Anote numa foto o que estiver errado.
       BATALHA no mapa; na CÚPULA, VOLTAR e SAIR na tabela do torneio.
 - [ ] **Bate-papo da SALA UNIÃO** (precisa de dois consoles): VOLTAR,
       TROCAR, ENVIAR e REGISTRO.
-- [ ] **OPÇÕES → MUNDO → AJUDAS**: ligar EFICÁCIA e MUDANÇAS ATRIB. (vêm
-      desligadas); o **?** de cada uma explica o que faz.
+- [ ] **OPÇÕES → MUNDO**: o **?** de EFICÁCIA (GOLPES) e de MUDANÇAS ATRIB.
+      (AJUDAS) explica o que cada uma faz.
 - [x] **EFICÁCIA, em batalha → LUTAR** (visto em 22/12): ×4, ×1, ×1/2 e
-      ×1/4 no canto dos golpes. Muda na próxima build: ver as correções acima.
+      ×1/4 no canto dos golpes. Mudou na teste-local9: ver as correções acima.
 - [x] **MUDANÇAS ATRIB., em batalha**: depois de um golpe que mude
       atributos, o atributo e o número no menu (os do inimigo em cima, os do
       seu POKéMON no meio); some quando ele é trocado.

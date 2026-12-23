@@ -473,6 +473,17 @@ O maior volume do projeto, sem equivalente no wiki.
             do PC nas duas telas ao sair das caixas (e os outros menus
             recriados na volta ao mapa), o título de RELEMBRAR sob as setas
             e VOLTAR no botão de cancelar da tela de baixo.
+      - [ ] Na `teste-local9` (22/12), sem PR e para todos os idiomas: a opção
+            CLIMA E TURNOS, desligada de início: no menu da batalha, o clima
+            e os efeitos de cada lado (REFLETIR, TELA DE LUZ, SALVAGUARDA,
+            NÉVOA e TACHINHAS) com os turnos que faltam. Função nova:
+            consultar o autor antes do PR.
+      - [ ] Também na `teste-local9`, sem PR e para todos os idiomas (patch
+            0114), cinco opções desligadas de início: ORGANIZAR BOLSA (START
+            ou um botão, por tipo e por nome), MAIS REGISTRADOS (até quatro
+            itens no Y, em botões), APELIDO NO MENU (sem ir a SLATEPORT),
+            MAPA SEM VENENO e TROCA NA CAPTURA (equipe cheia: um dos seis
+            vai para o PC). Funções novas: consultar o autor antes do PR.
       - Também para a próxima build de teste (21/12), sem PR e para todos os
         idiomas menos o japonês: a opção NOMES DOS NPCS, desligada de
         início: o nome de quem fala em uma etiqueta acima da caixa de texto,

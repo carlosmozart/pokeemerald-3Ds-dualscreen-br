@@ -267,6 +267,10 @@ diria (“É super efetivo!”, “Não é muito efetivo…”, “Acerto críti
   patch 0041). Os POKéMON são tratados no masculino (o POKéMON).
 - Etiquetas da opção EFICÁCIA: SUPER EFETIVO, EFETIVO, POUCO EFETIVO e NÃO
   AFETA, as palavras das mensagens acima (22/12).
+- Opção CLIMA E TURNOS: CHUVA, SOL FORTE, TEMPESTADE DE AREIA e GRANIZO, e os
+  lados INIMIGO e VOCÊ (22/12).
+- Opções novas de 22/12: ORGANIZAR BOLSA (ORGANIZAR POR TIPO / POR NOME), MAIS
+  REGISTRADOS, APELIDO NO MENU, MAPA SEM VENENO e TROCA NA CAPTURA.
 - O lado de cada um: “a equipe aliada” / “a equipe inimiga”.
 - Posse: “ATAQUE de MUDKIP”, “INTIMIDAÇÃO de GYARADOS” (a coisa antes do dono).
 - Atributos nas mensagens: PS, ATAQUE, DEFESA, VELOC., AT. ESP., DEF. ESP.,
