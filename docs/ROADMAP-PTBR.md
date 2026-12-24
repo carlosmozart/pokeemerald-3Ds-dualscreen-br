@@ -495,7 +495,7 @@ O maior volume do projeto, sem equivalente no wiki.
             E "EQUIPE AQUA GRUNT" virou "CAPANGA DA EQUIPE AQUA" na
             etiqueta e na batalha; também o feminino das classes, as classes
             por extenso, as duplas no plural e VICTOR WINSTRATE (patch 0117).
-      - [ ] Programadas em 24/12 para a próxima build, sem PR e para todos os
+      - [ ] Na `teste-local12` (24/12), sem PR e para todos os
             idiomas (patch 0118), seis opções desligadas de início: AVISO DE
             PEGAR, SEM LIGAÇÕES (só as comuns do POKéNAV), ITEM AO SOLTAR,
             LISTA DE FRUTAS (na tela de baixo), TROCAR ITENS (na equipe) e

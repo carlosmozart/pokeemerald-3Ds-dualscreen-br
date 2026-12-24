@@ -1,13 +1,13 @@
-# Testes no 3DS: teste-local11
+# Testes no 3DS: teste-local12
 
-Build: `E:\GitHub\emerald3ds-dev\build\teste-local11.3dsx` (23/12/2026). Ela
-substitui a `teste-local9` e a `teste-local10`. Nada disto tem PR ainda: só
+Build: `E:\GitHub\emerald3ds-dev\build\teste-local12.3dsx` (24/12/2026). Ela
+substitui a `teste-local11`. Nada disto tem PR ainda: só
 depois deste teste e da sua autorização.
 
 Os itens seguem a ordem do jogo, a partir da ida ao 3º ginásio (MAUVILLE).
 Anote numa foto o que estiver errado.
 
-## Para a próxima build: seis opções novas (24/12)
+## Novidade da teste-local12: seis opções novas
 
 Todas vêm desligadas. As quatro primeiras ficam em OPÇÕES → GERAL → ITENS.
 
@@ -28,7 +28,7 @@ Todas vêm desligadas. As quatro primeiras ficam em OPÇÕES → GERAL → ITENS
       ele ensinar.
 - [ ] Ler o **?** de cada uma.
 
-## Para a próxima build: nomes mais naturais (24/12)
+## Novidade da teste-local12: nomes mais naturais
 
 - [ ] **Golpes**: ATAQ. DE ASA no lugar de ATAQUE ASA; também ATAQ. DO CÉU,
       ATQ. DE LAMA, RAJ. DE FOGO, VISÃO FUTURA e PODER ANTIGO.
