@@ -484,6 +484,16 @@ O maior volume do projeto, sem equivalente no wiki.
             itens no Y, em botões), APELIDO NO MENU (sem ir a SLATEPORT),
             MAPA SEM VENENO e TROCA NA CAPTURA (equipe cheia: um dos seis
             vai para o PC). Funções novas: consultar o autor antes do PR.
+      - [ ] Corrigido na `teste-local10` (23/12) com as fotos, sem PR: o título
+            do teclado de apelido em português mostrava o último nome usado
+            pelo jogo (patch 0116; está também na 0.6.1 oficial), os
+            parênteses na tela de baixo e NOMES DOS NPCS em 80 falas que
+            continuam em outra mensagem (patch 0115).
+      - [ ] Para a `teste-local11`, sem PR: NOMES DOS NPCS também para os
+            treinadores, com a classe e o nome da batalha, em 1.134 falas de
+            antes e depois da luta. Moradores comuns não têm nome no jogo.
+            E GRUNT virou CAPANGA nos 53 capangas, com os mesmos POKéMON
+            (patch 0117).
       - Também para a próxima build de teste (21/12), sem PR e para todos os
         idiomas menos o japonês: a opção NOMES DOS NPCS, desligada de
         início: o nome de quem fala em uma etiqueta acima da caixa de texto,

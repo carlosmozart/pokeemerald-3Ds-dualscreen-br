@@ -1,15 +1,40 @@
-# Testes no 3DS: teste-local9
+# Testes no 3DS: teste-local11
 
-Build: `E:\GitHub\emerald3ds-dev\build\teste-local9.3dsx` (22/12/2026). Ela
-substitui a `teste-local8`. Nada disto tem PR ainda: só depois deste teste e
+Build: `E:\GitHub\emerald3ds-dev\build\teste-local11.3dsx` (**ainda não
+compilada**, à espera do seu pedido; a `teste-local10` está pronta). Ela
+substitui a `teste-local9` e a `teste-local10`. Nada disto tem PR ainda: só depois deste teste e
 da sua autorização.
 
 Os itens seguem a ordem do jogo, a partir da ida ao 3º ginásio (MAUVILLE).
 Anote numa foto o que estiver errado.
 
+## Novidade da teste-local11: nome dos treinadores
+
+- [ ] **NOMES DOS NPCS com treinadores**: quando um treinador desafia você, a
+      etiqueta mostra a classe e o nome ("JOVEM CALVIN"), como na batalha.
+- [ ] **Falar com ele depois da batalha**: a mesma etiqueta.
+- [ ] **Líderes de ginásio**: só o nome ("WATTSON"), antes da batalha e ao
+      explicar a insígnia.
+- [ ] **Nome comprido** ("TREINADOR ÁS JENNIFER"): inteiro dentro da etiqueta
+      (foto).
+- [ ] **Capangas da EQUIPE AQUA e da EQUIPE MAGMA**: "EQUIPE AQUA CAPANGA" na
+      etiqueta e na batalha, no lugar de GRUNT.
+
+## Correções da teste-local10 (achadas nas fotos de 23/12)
+
+- [ ] **Capturar e dar apelido**: o título do teclado é "Apelido de GULPIN?",
+      com o nome do POKéMON capturado. Antes mostrava "GULPINApelido de Zig?":
+      era a tradução do título, desde a primeira versão em português.
+- [ ] **APELIDO no menu da equipe**: o mesmo título certo.
+- [ ] **O ? de MAIS REGISTRADOS**: "o Y (SELECT) abre…", com os parênteses, e
+      não "?SELECT??".
+- [ ] **NOMES DOS NPCS**: a etiqueta continua quando o personagem fala em
+      outra mensagem (80 falas): WALLY depois da batalha em MAUVILLE, a MAMÃE
+      na mudança, MAY e BRENDAN antes de batalhar.
+
 ## Novidade da teste-local9: CLIMA E TURNOS
 
-- [ ] **OPÇÕES → MUNDO → AJUDAS**: ligar CLIMA E TURNOS (vem desligada) e ler
+- [x] **OPÇÕES → MUNDO → AJUDAS**: ligar CLIMA E TURNOS (vem desligada) e ler
       o **?**. EFICÁCIA passou para a aba GOLPES e continua como você deixou.
 - [ ] **Clima**: com chuva, sol, areia ou granizo, o nome e os turnos que
       faltam (contando o atual) entre LUTAR e BOLSA; em vermelho no último.
@@ -28,25 +53,26 @@ Anote numa foto o que estiver errado.
 Todas vêm desligadas. Antes de começar, faça uma cópia do save: a troca na
 captura e os itens registrados gravam nele.
 
-- [ ] **OPÇÕES → GERAL → MENUS**: ligar ORGANIZAR BOLSA, MAIS REGISTRADOS e
+- [x] **OPÇÕES → GERAL → MENUS**: ligar ORGANIZAR BOLSA, MAIS REGISTRADOS e
       APELIDO NO MENU. **OPÇÕES → PARTIDA → REGRAS**: ligar MAPA SEM VENENO e
       TROCA NA CAPTURA. Ler o **?** de cada uma.
-- [ ] **ORGANIZAR BOLSA**: na BOLSA aberta, o botão ORGANIZAR POR TIPO ao lado
+- [x] **ORGANIZAR BOLSA**: na BOLSA aberta, o botão ORGANIZAR POR TIPO ao lado
       da descrição (ou START); depois ele vira POR NOME. Os itens e as
       quantidades continuam os mesmos. Em MTs e FRUTAS o botão não aparece.
-- [ ] **MAIS REGISTRADOS, na BOLSA**: registrar a bicicleta, a vara e outro
+- [x] **MAIS REGISTRADOS, na BOLSA**: registrar a bicicleta, a vara e outro
       item-chave (até quatro): cada um mostra SELECT na lista. O quinto faz o
       som de erro e não entra.
 - [ ] **MAIS REGISTRADOS, no mapa**: tocar no Y (ou apertar) abre os itens em
       botões; escolher usa o item, VOLTAR devolve o controle. Com um só
-      registrado, ele é usado direto. Salvar, reabrir e ver se continuam lá.
-- [ ] **APELIDO NO MENU**: equipe → um POKéMON seu → APELIDO: o teclado abre,
+      registrado, ele é usado direto (visto em 23/12). Falta: salvar, reabrir
+      e ver se continuam lá.
+- [x] **APELIDO NO MENU**: equipe → um POKéMON seu → APELIDO: o teclado abre,
       o nome muda e a tela volta para a equipe. Sem APELIDO nos ovos e nos
       recebidos em troca. Com três golpes de campo ou mais, pode não caber.
-- [ ] **APELIDO com os menus clássicos ligados**: o mesmo caminho.
+- [x] **APELIDO com os menus clássicos ligados**: o mesmo caminho.
 - [ ] **MAPA SEM VENENO**: com um POKéMON envenenado, andar: os PS não caem e
       a tela não pisca. Em batalha o veneno continua.
-- [ ] **TROCA NA CAPTURA, equipe cheia**: depois da captura e antes do
+- [x] **TROCA NA CAPTURA, equipe cheia**: depois da captura e antes do
       apelido, "Trocar um POKéMON da equipe pelo que você capturou?" (começa
       no NÃO). SIM mostra os seis com o nível; o escolhido vai para o PC e o
       novo fica no lugar dele. Conferir a equipe e a caixa depois.
@@ -57,7 +83,7 @@ captura e os itens registrados gravam nele.
 
 ## Correções da teste-local9
 
-- [ ] **CENTRO POKéMON → PC → entrar nas caixas e sair**: o menu (RETIRAR,
+- [x] **CENTRO POKéMON → PC → entrar nas caixas e sair**: o menu (RETIRAR,
       DEPOSITAR…) só na tela de baixo; em cima, só a descrição.
 - [ ] **O mesmo em outros menus**: PC do quarto → ITENS → guardar um item e
       voltar; POKé MART → comprar e voltar; estojo de POKéBLOCK → escolher um.
@@ -73,12 +99,12 @@ captura e os itens registrados gravam nele.
 
 ## Novidades da teste-local8
 
-- [ ] **BOLSA → MTs E MOs → usar uma MT** (menu HD): "Ela tem o golpe…"
+- [x] **BOLSA → MTs E MOs → usar uma MT** (menu HD): "Ela tem o golpe…"
       sozinho na caixa; depois do toque, "Ensinar … a um POKéMON?" inteiro,
       com SIM/NÃO.
-- [ ] **BOLSA → FRUTAS → ver a etiqueta**: PICANTE, SECO, DOCE, AMARGO e
+- [x] **BOLSA → FRUTAS → ver a etiqueta**: PICANTE, SECO, DOCE, AMARGO e
       AZEDO, cada um dentro do seu círculo.
-- [ ] **POKéNAV → CONDIÇÃO → equipe**: ESTILO, BELEZA, FOFURA, ESPERTEZA e
+- [x] **POKéNAV → CONDIÇÃO → equipe**: ESTILO, BELEZA, FOFURA, ESPERTEZA e
       FORÇA em volta do gráfico.
 - [ ] **Misturador de FRUTAS** (salões de concurso): JÁ! depois de 3, 2, 1.
 - [ ] **Estojo de POKéBLOCK**: PICANTE inteiro na lista de sabores e MACIEZ
