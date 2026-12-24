@@ -58,6 +58,8 @@
 - The labels and help of the bottom screen can hold parentheses.
 - FORGET HMS (OPTIONS > WORLD > MOVES, off by default): a new move can take
   an HM move's place without the Move Deleter.
+- The Pokémon shown when a field move is used no longer takes another sprite's
+  colours when the field has run out of palettes.
 - In a double battle, a foe chosen by a tap no longer disappears at times: the
   blinking of the target ended with a wrong idea of whether it was shown.
 - The scrolling lists of the field (the PC's items, letters and decorations,
