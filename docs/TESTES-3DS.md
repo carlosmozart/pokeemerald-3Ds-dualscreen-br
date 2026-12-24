@@ -7,6 +7,19 @@ depois deste teste e da sua autorização.
 Os itens seguem a ordem do jogo, a partir da ida ao 3º ginásio (MAUVILLE).
 Anote numa foto o que estiver errado.
 
+## Para a próxima build (ainda não compilada)
+
+- [ ] **Inimigo que sumia em dupla**: escolher por toque o inimigo da
+      esquerda, várias vezes na mesma batalha. Os dois continuam visíveis.
+- [ ] **Listas só embaixo**: PC → itens (retirar e jogar fora): em cima ficam
+      o título, a descrição e o desenho; embaixo, os nomes com a quantidade.
+      Trocar a ordem com SELECT também.
+- [ ] **CARTAS do PC**: as linhas de baixo mostram quem mandou.
+- [ ] **CRECHE** com dois POKéMON: a lista de baixo mostra o nome e o nível, e
+      o toque escolhe.
+- [ ] **Decorações** (quarto ou BASE SECRETA): bola vermelha ou azul na linha
+      das que estão em uso.
+
 ## Novidade da teste-local12: seis opções novas
 
 Todas vêm desligadas. As quatro primeiras ficam em OPÇÕES → GERAL → ITENS.

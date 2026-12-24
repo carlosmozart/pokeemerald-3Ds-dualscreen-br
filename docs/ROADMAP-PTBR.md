@@ -502,6 +502,12 @@ O maior volume do projeto, sem equivalente no wiki.
             RELEMBRAR MAIS (pré-evoluções e os tutores de uso único que já
             ensinaram; sem os da BATTLE FRONTIER). Funções novas: consultar
             o autor antes do PR.
+      - [ ] Para a próxima build (24/12), sem PR e para todos os idiomas:
+            as listas com rolagem do mapa (itens e cartas do PC, decorações,
+            lojas especiais, tutores, CRECHE) só na tela de baixo, agora com
+            a quantidade, o remetente e o nível nas linhas (patch 0119); e o
+            inimigo que às vezes sumia em batalha em dupla ao ser escolhido
+            por toque (erro também do port original).
       - Também para a próxima build de teste (21/12), sem PR e para todos os
         idiomas menos o japonês: a opção NOMES DOS NPCS, desligada de
         início: o nome de quem fala em uma etiqueta acima da caixa de texto,
