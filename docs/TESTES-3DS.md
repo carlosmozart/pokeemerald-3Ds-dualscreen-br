@@ -7,6 +7,27 @@ depois deste teste e da sua autorização.
 Os itens seguem a ordem do jogo, a partir da ida ao 3º ginásio (MAUVILLE).
 Anote numa foto o que estiver errado.
 
+## Para a próxima build: seis opções novas (24/12)
+
+Todas vêm desligadas. As quatro primeiras ficam em OPÇÕES → GERAL → ITENS.
+
+- [ ] **TROCAR ITENS**: equipe → POKéMON com item → ITEM → TROCAR → outro da
+      equipe. Testar com quem não segura nada, com quem já segura um item e
+      com uma CARTA. Um OVO deve ser recusado.
+- [ ] **ITEM AO SOLTAR**: no PC, soltar um POKéMON que segura um item: a
+      mensagem diz que ele foi para a BOLSA, e o item está lá. **Salve antes.**
+- [ ] **AVISO DE PEGAR**: com um ZIGZAGOON sem item na equipe, depois de
+      algumas batalhas: "ZIGZAGOON achou POÇÃO!" (foto).
+- [ ] **LISTA DE FRUTAS**: tocar no nome do lugar em cima do mapa: rota, fruta
+      e PRONTA ou as horas (foto). Com a lista de selvagens ligada, o toque
+      passa por ela antes.
+- [ ] **SEM LIGAÇÕES** (PARTIDA → REGRAS): os treinadores não ligam mais; as
+      ligações da história continuam.
+- [ ] **RELEMBRAR MAIS** (MUNDO → GOLPES): num POKéMON evoluído, RELEMBRAR
+      mostra também golpes da forma anterior; os de um tutor só depois que
+      ele ensinar.
+- [ ] Ler o **?** de cada uma.
+
 ## Para a próxima build: nomes mais naturais (24/12)
 
 - [ ] **Golpes**: ATAQ. DE ASA no lugar de ATAQUE ASA; também ATAQ. DO CÉU,

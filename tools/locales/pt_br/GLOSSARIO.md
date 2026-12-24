@@ -278,6 +278,9 @@ diria (“É super efetivo!”, “Não é muito efetivo…”, “Acerto críti
   lados INIMIGO e VOCÊ (22/12).
 - Opções novas de 22/12: ORGANIZAR BOLSA (ORGANIZAR POR TIPO / POR NOME), MAIS
   REGISTRADOS, APELIDO NO MENU, MAPA SEM VENENO e TROCA NA CAPTURA.
+- Opções novas de 24/12: TROCAR ITENS (TROCAR no menu ITEM), ITEM AO SOLTAR,
+  AVISO DE PEGAR (“ZIGZAGOON achou POÇÃO!”), LISTA DE FRUTAS (PRONTA ou as
+  horas que faltam), SEM LIGAÇÕES e RELEMBRAR MAIS.
 - O lado de cada um: “a equipe aliada” / “a equipe inimiga”.
 - Posse: “ATAQUE de MUDKIP”, “INTIMIDAÇÃO de GYARADOS” (a coisa antes do dono).
 - Atributos nas mensagens: PS, ATAQUE, DEFESA, VELOC., AT. ESP., DEF. ESP.,
