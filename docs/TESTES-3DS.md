@@ -17,8 +17,8 @@ Anote numa foto o que estiver errado.
       explicar a insígnia.
 - [ ] **Nome comprido** ("TREINADOR ÁS JENNIFER"): inteiro dentro da etiqueta
       (foto).
-- [ ] **Capangas da EQUIPE AQUA e da EQUIPE MAGMA**: "EQUIPE AQUA CAPANGA" na
-      etiqueta e na batalha, no lugar de GRUNT.
+- [ ] **Capangas da EQUIPE AQUA e da EQUIPE MAGMA**: "CAPANGA DA EQUIPE
+      AQUA" na etiqueta e na batalha, no lugar de "EQUIPE AQUA GRUNT".
 
 ## Correções da teste-local10 (achadas nas fotos de 23/12)
 

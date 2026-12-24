@@ -173,7 +173,7 @@ Os nomes dos POKéMON não se traduzem.
 | Magma Hideout | ESCONDERIJO MAGMA | |
 | Cave of Origin | CAVERNA DA ORIGEM | |
 | Mt. Pyre | MONTE PYRE | |
-| Grunt | CAPANGA | |
+| Grunt | CAPANGA | como treinador, CAPANGA DA EQUIPE AQUA / MAGMA (o jogo põe a classe antes do nome; o patch 0117 inverte) |
 | Bird Pokémon | POKéMON PÁSSARO | |
 | Super Repel | SUPER REPELENTE | REPELENTE SUP no nome do item |
 | Contest Hall / Master Rank | SALÃO DE CONCURSOS / NÍVEL MESTRE (no título do resultado, NÍVEL NORMAL, SUPER, HIPER, MESTRE e ESPERT. para SMART) | concursos: CONCURSO DE ESTILO, BELEZA, FOFURA, ESPERTEZA, FORÇA |
