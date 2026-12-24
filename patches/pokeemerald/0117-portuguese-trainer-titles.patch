@@ -161,10 +161,10 @@ index e4fd169..21740bc 100644
  #else
  static bool8 IsFrontierTrainerFemale(u16 trainerId)
 diff --git a/src/pokemon.c b/src/pokemon.c
-index b25708d..6d1009e 100644
+index b25708d..46b24ae 100644
 --- a/src/pokemon.c
 +++ b/src/pokemon.c
-@@ -7094,10 +7094,102 @@ void HandleSetPokedexFlag(u16 nationalNum, u8 caseId, u32 personality)
+@@ -7094,10 +7094,105 @@ void HandleSetPokedexFlag(u16 nationalNum, u8 caseId, u32 personality)
      }
  }
  
@@ -260,6 +260,9 @@ index b25708d..6d1009e 100644
 +#if defined(PORT_BRIDGE) && CTR_LANG_PT_BR
 +    if (IsTeamGrunt(trainerId))
 +        return sText_GruntOf;
++    // The family's name is the class: "VICTOR WINSTRATE".
++    if (gTrainers[trainerId].trainerClass == TRAINER_CLASS_WINSTRATE)
++        return gTrainers[trainerId].trainerName;
 +    if (gTrainers[trainerId].trainerClass == TRAINER_CLASS_LEADER && IsTrainerPair(trainerId))
 +        return sText_Leaders;
 +    return GetTrainerTitle(gTrainers[trainerId].trainerClass, gTrainers[trainerId].encounterMusic_gender & F_TRAINER_FEMALE);
@@ -267,12 +270,12 @@ index b25708d..6d1009e 100644
  #if defined(PORT_BRIDGE) && GAME_LANGUAGE == LANGUAGE_GERMAN
      return GetTrainerClassNameGenderSpecific(gTrainers[trainerId].trainerClass, gTrainers[trainerId].encounterMusic_gender, gTrainers[trainerId].trainerName);
  #else
-@@ -7109,6 +7201,33 @@ const u8 *GetTrainerNameFromId(u16 trainerId)
+@@ -7109,6 +7204,33 @@ const u8 *GetTrainerNameFromId(u16 trainerId)
  {
      if (trainerId >= TRAINERS_COUNT)
          trainerId = TRAINER_NONE;
 +#if defined(PORT_BRIDGE) && CTR_LANG_PT_BR
-+    if (IsTeamGrunt(trainerId))
++    if (IsTeamGrunt(trainerId) || gTrainers[trainerId].trainerClass == TRAINER_CLASS_WINSTRATE)
 +        return gTrainerClassNames[gTrainers[trainerId].trainerClass];
 +    if (IsTrainerPair(trainerId))
 +    {
