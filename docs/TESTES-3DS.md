@@ -1,9 +1,8 @@
 # Testes no 3DS: teste-local11
 
-Build: `E:\GitHub\emerald3ds-dev\build\teste-local11.3dsx` (**ainda não
-compilada**, à espera do seu pedido; a `teste-local10` está pronta). Ela
-substitui a `teste-local9` e a `teste-local10`. Nada disto tem PR ainda: só depois deste teste e
-da sua autorização.
+Build: `E:\GitHub\emerald3ds-dev\build\teste-local11.3dsx` (23/12/2026). Ela
+substitui a `teste-local9` e a `teste-local10`. Nada disto tem PR ainda: só
+depois deste teste e da sua autorização.
 
 Os itens seguem a ordem do jogo, a partir da ida ao 3º ginásio (MAUVILLE).
 Anote numa foto o que estiver errado.
@@ -15,7 +14,7 @@ Anote numa foto o que estiver errado.
 - [ ] **Falar com ele depois da batalha**: a mesma etiqueta.
 - [ ] **Líderes de ginásio**: só o nome ("WATTSON"), antes da batalha e ao
       explicar a insígnia.
-- [ ] **Nome comprido** ("TREINADOR ÁS JENNIFER"): inteiro dentro da etiqueta
+- [ ] **Nome comprido** ("TREINADORA ÁS JENNIFER"): inteiro dentro da etiqueta
       (foto).
 - [ ] **Capangas da EQUIPE AQUA e da EQUIPE MAGMA**: "CAPANGA DA EQUIPE
       AQUA" na etiqueta e na batalha, no lugar de "EQUIPE AQUA GRUNT".
@@ -25,6 +24,9 @@ Anote numa foto o que estiver errado.
       117, "VETERANA E CALOURA ANNA E MEG" (foto).
 - [ ] **Classes por extenso**: "CRIADOR DE AVES", "NADADORA MIRIM",
       "DAMA DA SOMBRINHA"… sem cortar na caixa da batalha.
+- [ ] **Família WINSTRATE** (ROTA 111): "VICTOR WINSTRATE", com o sobrenome
+      depois do nome, na batalha e na etiqueta; o mesmo com VICTORIA, VIVI e
+      VICKY.
 - [ ] **Registrar um treinador no POKéNAV**: "O POKéNAV registrou" e o nome.
 
 ## Correções da teste-local10 (achadas nas fotos de 23/12)

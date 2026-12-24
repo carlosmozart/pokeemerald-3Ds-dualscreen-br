@@ -174,7 +174,7 @@ Os nomes dos POKéMON não se traduzem.
 | Cave of Origin | CAVERNA DA ORIGEM | |
 | Mt. Pyre | MONTE PYRE | |
 | Grunt | CAPANGA | como treinador, CAPANGA DA EQUIPE AQUA / MAGMA (o jogo põe a classe antes do nome; o patch 0117 inverte) |
-| Classes por extenso, na batalha e na etiqueta | TREINADORA ÁS, CRIADORA {PKMN}, TREINADORA {PKMN} (mulheres); CRIADOR DE AVES, NADADOR(A) MIRIM, PIQUENIQUEIRA, DOMADOR DE DRAGÕES, DAMA DA SOMBRINHA, DAMA DOS AROMAS, MANÍACO POR INSETOS / RUÍNAS, VETERANA E CALOURA (SR. AND JR.: duas garotas), REPÓRTERES, LÍDERES (TATE E LIZA); os CÉREBROS por extenso | patch 0117; duplas com E no lugar de & e o verbo no plural; a lista do POKéNAV e o DOMO ficam com as formas curtas |
+| Classes por extenso, na batalha e na etiqueta | TREINADORA ÁS, CRIADORA {PKMN}, TREINADORA {PKMN} (mulheres); CRIADOR DE AVES, NADADOR(A) MIRIM, PIQUENIQUEIRA, DOMADOR DE DRAGÕES, DAMA DA SOMBRINHA, DAMA DOS AROMAS, MANÍACO POR INSETOS / RUÍNAS, VETERANA E CALOURA (SR. AND JR.: duas garotas), REPÓRTERES, LÍDERES (TATE E LIZA), VICTOR WINSTRATE (sobrenome depois do nome); os CÉREBROS por extenso | patch 0117; duplas com E no lugar de & e o verbo no plural; a lista do POKéNAV e o DOMO ficam com as formas curtas |
 | Bird Pokémon | POKéMON PÁSSARO | |
 | Super Repel | SUPER REPELENTE | REPELENTE SUP no nome do item |
 | Contest Hall / Master Rank | SALÃO DE CONCURSOS / NÍVEL MESTRE (no título do resultado, NÍVEL NORMAL, SUPER, HIPER, MESTRE e ESPERT. para SMART) | concursos: CONCURSO DE ESTILO, BELEZA, FOFURA, ESPERTEZA, FORÇA |

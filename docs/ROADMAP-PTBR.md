@@ -494,7 +494,13 @@ O maior volume do projeto, sem equivalente no wiki.
             antes e depois da luta. Moradores comuns não têm nome no jogo.
             E "EQUIPE AQUA GRUNT" virou "CAPANGA DA EQUIPE AQUA" na
             etiqueta e na batalha; também o feminino das classes, as classes
-            por extenso e as duplas no plural (patch 0117).
+            por extenso, as duplas no plural e VICTOR WINSTRATE (patch 0117).
+      - [ ] Combinadas em 23/12 para depois do teste da `teste-local11`, nesta
+            ordem (opções desligadas de início; consultar o autor antes do
+            PR): aviso do item achado por PEGAR (Pickup), desligar as
+            ligações comuns do POKéNAV, item de volta à BOLSA ao soltar um
+            POKéMON, painel de FRUTAS, trocar itens entre POKéMON da equipe
+            e RELEMBRAR com golpes de tutores e de pré-evoluções.
       - Também para a próxima build de teste (21/12), sem PR e para todos os
         idiomas menos o japonês: a opção NOMES DOS NPCS, desligada de
         início: o nome de quem fala em uma etiqueta acima da caixa de texto,
