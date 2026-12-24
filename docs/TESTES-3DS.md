@@ -9,9 +9,9 @@ Anote numa foto o que estiver errado.
 
 ## Novidade da teste-local11: nome dos treinadores
 
-- [ ] **NOMES DOS NPCS com treinadores**: quando um treinador desafia você, a
+- [x] **NOMES DOS NPCS com treinadores**: quando um treinador desafia você, a
       etiqueta mostra a classe e o nome ("JOVEM CALVIN"), como na batalha.
-- [ ] **Falar com ele depois da batalha**: a mesma etiqueta.
+- [x] **Falar com ele depois da batalha**: a mesma etiqueta.
 - [ ] **Líderes de ginásio**: só o nome ("WATTSON"), antes da batalha e ao
       explicar a insígnia.
 - [ ] **Nome comprido** ("TREINADORA ÁS JENNIFER"): inteiro dentro da etiqueta
@@ -27,15 +27,15 @@ Anote numa foto o que estiver errado.
 - [ ] **Família WINSTRATE** (ROTA 111): "VICTOR WINSTRATE", com o sobrenome
       depois do nome, na batalha e na etiqueta; o mesmo com VICTORIA, VIVI e
       VICKY.
-- [ ] **Registrar um treinador no POKéNAV**: "O POKéNAV registrou" e o nome.
+- [x] **Registrar um treinador no POKéNAV**: "O POKéNAV registrou" e o nome.
 
 ## Correções da teste-local10 (achadas nas fotos de 23/12)
 
-- [ ] **Capturar e dar apelido**: o título do teclado é "Apelido de GULPIN?",
+- [x] **Capturar e dar apelido**: o título do teclado é "Apelido de GULPIN?",
       com o nome do POKéMON capturado. Antes mostrava "GULPINApelido de Zig?":
       era a tradução do título, desde a primeira versão em português.
-- [ ] **APELIDO no menu da equipe**: o mesmo título certo.
-- [ ] **O ? de MAIS REGISTRADOS**: "o Y (SELECT) abre…", com os parênteses, e
+- [x] **APELIDO no menu da equipe**: o mesmo título certo.
+- [x] **O ? de MAIS REGISTRADOS**: "o Y (SELECT) abre…", com os parênteses, e
       não "?SELECT??".
 - [ ] **NOMES DOS NPCS**: a etiqueta continua quando o personagem fala em
       outra mensagem (80 falas): WALLY depois da batalha em MAUVILLE, a MAMÃE
@@ -49,7 +49,7 @@ Anote numa foto o que estiver errado.
       faltam (contando o atual) entre LUTAR e BOLSA; em vermelho no último.
       Clima do mapa ou de habilidade aparece sem número, porque não acaba
       sozinho.
-- [ ] **Efeitos de cada lado**: embaixo dos botões, INIMIGO e VOCÊ com
+- [x] **Efeitos de cada lado**: embaixo dos botões, INIMIGO e VOCÊ com
       REFLETIR, TELA DE LUZ, SALVAGUARDA e NÉVOA (turnos) e TACHINHAS
       (camadas, ×1 a ×3).
 - [ ] **Junto com MUDANÇAS ATRIB.**: as duas linhas do meio sem se cobrir e
@@ -71,7 +71,7 @@ captura e os itens registrados gravam nele.
 - [x] **MAIS REGISTRADOS, na BOLSA**: registrar a bicicleta, a vara e outro
       item-chave (até quatro): cada um mostra SELECT na lista. O quinto faz o
       som de erro e não entra.
-- [ ] **MAIS REGISTRADOS, no mapa**: tocar no Y (ou apertar) abre os itens em
+- [x] **MAIS REGISTRADOS, no mapa**: tocar no Y (ou apertar) abre os itens em
       botões; escolher usa o item, VOLTAR devolve o controle. Com um só
       registrado, ele é usado direto (visto em 23/12). Falta: salvar, reabrir
       e ver se continuam lá.
@@ -97,11 +97,12 @@ captura e os itens registrados gravam nele.
 - [ ] **O mesmo em outros menus**: PC do quarto → ITENS → guardar um item e
       voltar; POKé MART → comprar e voltar; estojo de POKéBLOCK → escolher um.
 - [ ] **Botão de cancelar desses menus**: VOLTAR, e não CANCELAR.
-- [ ] **RELEMBRAR**: o título é BATALHA (e CONCURSO, com ← ou →), livre das
+- [x] **RELEMBRAR**: o título é BATALHA (e CONCURSO, com ← ou →), livre das
       setas vermelhas.
-- [ ] **EFICÁCIA, em palavras**: SUPER EFETIVO, EFETIVO, POUCO EFETIVO ou
+- [x] **EFICÁCIA, em palavras**: SUPER EFETIVO, EFETIVO, POUCO EFETIVO ou
       NÃO AFETA na borda de cima de cada golpe, sem cobrir o nome.
-- [ ] **EFICÁCIA, em dupla**: duas etiquetas por golpe, uma para cada
+- [ ] **EFICÁCIA, em dupla** (na `teste-local11` as duas estão trocadas de
+      lado; corrigido em 24/12, conferir na próxima build): duas etiquetas por golpe, uma para cada
       inimigo (a da esquerda é a do inimigo da esquerda na escolha do alvo).
 - [ ] **EFICÁCIA, espécie nova**: nada na primeira batalha contra ela; na
       segunda, aparece, mesmo sem ter capturado.
