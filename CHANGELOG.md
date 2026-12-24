@@ -61,6 +61,7 @@
 - The Pokémon shown when a field move is used, the Poké Balls that roll as a
   battle starts and the field's other effects no longer take another sprite's
   colours when the field has run out of palettes.
+- The foe's info box no longer disappears for a few frames as it slides in.
 - In a double battle, a foe chosen by a tap no longer disappears at times: the
   blinking of the target ended with a wrong idea of whether it was shown.
 - The scrolling lists of the field (the PC's items, letters and decorations,
