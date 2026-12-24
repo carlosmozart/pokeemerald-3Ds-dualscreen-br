@@ -16,7 +16,7 @@
 - NPC NAMES (OPTIONS > WORLD > FIELD, off by default): the name of the
   character who is talking is on a tag over the message box instead of at the
   start of the text, and changes with the speaker. Only characters the game
-  names; not in the Japanese game.
+  names, trainers among them; not in the Japanese game.
 - RELEARN MOVES (OPTIONS > WORLD > MOVES, off by default): RELEARN in the
   menu of a Pokémon with forgotten level-up moves opens the Move Relearner's
   list, with no Heart Scale, and goes back to the party, or to the
