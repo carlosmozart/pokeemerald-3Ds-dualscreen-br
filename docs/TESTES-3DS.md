@@ -19,6 +19,13 @@ Anote numa foto o que estiver errado.
       (foto).
 - [ ] **Capangas da EQUIPE AQUA e da EQUIPE MAGMA**: "CAPANGA DA EQUIPE
       AQUA" na etiqueta e na batalha, no lugar de "EQUIPE AQUA GRUNT".
+- [ ] **Treinadoras**: "TREINADORA ÁS JENNIFER", "CRIADORA {PKMN} LYDIA" e,
+      na batalha, "TREINADORA {PKMN} MAY".
+- [ ] **Duplas**: "GÊMEAS GINA E MIA querem batalhar!" e "mandaram"; na ROTA
+      117, "VETERANA E CALOURA ANNA E MEG" (foto).
+- [ ] **Classes por extenso**: "CRIADOR DE AVES", "NADADORA MIRIM",
+      "DAMA DA SOMBRINHA"… sem cortar na caixa da batalha.
+- [ ] **Registrar um treinador no POKéNAV**: "O POKéNAV registrou" e o nome.
 
 ## Correções da teste-local10 (achadas nas fotos de 23/12)
 

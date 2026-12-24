@@ -493,7 +493,8 @@ O maior volume do projeto, sem equivalente no wiki.
             treinadores, com a classe e o nome da batalha, em 1.134 falas de
             antes e depois da luta. Moradores comuns não têm nome no jogo.
             E "EQUIPE AQUA GRUNT" virou "CAPANGA DA EQUIPE AQUA" na
-            etiqueta e na batalha (patch 0117).
+            etiqueta e na batalha; também o feminino das classes, as classes
+            por extenso e as duplas no plural (patch 0117).
       - Também para a próxima build de teste (21/12), sem PR e para todos os
         idiomas menos o japonês: a opção NOMES DOS NPCS, desligada de
         início: o nome de quem fala em uma etiqueta acima da caixa de texto,
