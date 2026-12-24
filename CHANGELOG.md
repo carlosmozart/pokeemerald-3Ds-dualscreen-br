@@ -36,6 +36,9 @@
 - SWAP ON CATCH (OPTIONS > GAME > RULES, off by default): with a full party, a
   catch asks whether to send one of the party to the PC and keep the new one in
   its place. Not one that holds MAIL, nor the only one with SURF or DIVE.
+- The Portuguese nickname screen's title no longer shows the last name the game
+  used in place of the Pokémon's.
+- The labels and help of the bottom screen can hold parentheses.
 - FORGET HMS (OPTIONS > WORLD > MOVES, off by default): a new move can take
   an HM move's place without the Move Deleter.
 - The PC's menu is no longer on both screens after the boxes are closed. The
