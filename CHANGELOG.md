@@ -36,6 +36,22 @@
 - SWAP ON CATCH (OPTIONS > GAME > RULES, off by default): with a full party, a
   catch asks whether to send one of the party to the PC and keep the new one in
   its place. Not one that holds MAIL, nor the only one with SURF or DIVE.
+- MOVE HELD ITEMS (OPTIONS > GENERAL > ITEMS, off by default): MOVE in the ITEM
+  menu of a Pokémon gives what it holds to another of the party, or swaps it
+  for what that one holds.
+- KEEP FREED ITEM (OPTIONS > GENERAL > ITEMS, off by default): the item of a
+  Pokémon released in the PC goes to the Bag, or to the PC when the Bag is full.
+- PICKUP NOTICE (OPTIONS > GENERAL > ITEMS, off by default): after a battle, a
+  message for each Pokémon that found an item with Pickup.
+- BERRY LIST (OPTIONS > GENERAL > ITEMS, off by default): a tap on the map's
+  title shows the berry trees come across so far, by route: the berry, how many
+  trees, and whether it is ready or in how many hours.
+- NO CHAT CALLS (OPTIONS > GAME > RULES, off by default): registered Trainers do
+  not call while you walk. The story's calls still come.
+- RELEARN MORE (OPTIONS > WORLD > MOVES, off by default): the Move Relearner's
+  list, in the party menu and in Fallarbor, adds the moves of the stages a
+  Pokémon evolved from, up to its level, and those of the one-time tutors who
+  have already taught. The Battle Frontier's tutors are not included.
 - The Portuguese nickname screen's title no longer shows the last name the game
   used in place of the Pokémon's.
 - The labels and help of the bottom screen can hold parentheses.
