@@ -24,26 +24,26 @@ Anote numa foto o que estiver errado.
 
 Todas vêm desligadas. As quatro primeiras ficam em OPÇÕES → GERAL → ITENS.
 
-- [ ] **TROCAR ITENS**: equipe → POKéMON com item → ITEM → TROCAR → outro da
+- [x] **TROCAR ITENS**: equipe → POKéMON com item → ITEM → TROCAR → outro da
       equipe. Testar com quem não segura nada, com quem já segura um item e
       com uma CARTA. Um OVO deve ser recusado.
-- [ ] **ITEM AO SOLTAR**: no PC, soltar um POKéMON que segura um item: a
+- [x] **ITEM AO SOLTAR**: no PC, soltar um POKéMON que segura um item: a
       mensagem diz que ele foi para a BOLSA, e o item está lá. **Salve antes.**
-- [ ] **AVISO DE PEGAR**: com um ZIGZAGOON sem item na equipe, depois de
+- [x] **AVISO DE PEGAR**: com um ZIGZAGOON sem item na equipe, depois de
       algumas batalhas: "ZIGZAGOON achou POÇÃO!" (foto).
-- [ ] **LISTA DE FRUTAS**: tocar no nome do lugar em cima do mapa: rota, fruta
+- [x] **LISTA DE FRUTAS**: tocar no nome do lugar em cima do mapa: rota, fruta
       e PRONTA ou as horas (foto). Com a lista de selvagens ligada, o toque
       passa por ela antes.
-- [ ] **SEM LIGAÇÕES** (PARTIDA → REGRAS): os treinadores não ligam mais; as
+- [x] **SEM LIGAÇÕES** (PARTIDA → REGRAS): os treinadores não ligam mais; as
       ligações da história continuam.
-- [ ] **RELEMBRAR MAIS** (MUNDO → GOLPES): num POKéMON evoluído, RELEMBRAR
+- [x] **RELEMBRAR MAIS** (MUNDO → GOLPES): num POKéMON evoluído, RELEMBRAR
       mostra também golpes da forma anterior; os de um tutor só depois que
       ele ensinar.
-- [ ] Ler o **?** de cada uma.
+- [x] Ler o **?** de cada uma.
 
 ## Novidade da teste-local12: nomes mais naturais
 
-- [ ] **Golpes**: ATAQ. DE ASA no lugar de ATAQUE ASA; também ATAQ. DO CÉU,
+- [x] **Golpes**: ATAQ. DE ASA no lugar de ATAQUE ASA; também ATAQ. DO CÉU,
       ATQ. DE LAMA, RAJ. DE FOGO, VISÃO FUTURA e PODER ANTIGO.
 - [ ] **Itens**: SUPER REPEL., REPEL. MÁXIMO, ACH. DE ITENS e BISC. DE LAVA
       inteiros na BOLSA e na loja.
@@ -53,7 +53,7 @@ Todas vêm desligadas. As quatro primeiras ficam em OPÇÕES → GERAL → ITENS
 - [x] **NOMES DOS NPCS com treinadores**: quando um treinador desafia você, a
       etiqueta mostra a classe e o nome ("JOVEM CALVIN"), como na batalha.
 - [x] **Falar com ele depois da batalha**: a mesma etiqueta.
-- [ ] **Líderes de ginásio**: só o nome ("WATTSON"), antes da batalha e ao
+- [x] **Líderes de ginásio**: só o nome ("WATTSON"), antes da batalha e ao
       explicar a insígnia.
 - [ ] **Nome comprido** ("TREINADORA ÁS JENNIFER"): inteiro dentro da etiqueta
       (foto).
@@ -142,8 +142,8 @@ captura e os itens registrados gravam nele.
       setas vermelhas.
 - [x] **EFICÁCIA, em palavras**: SUPER EFETIVO, EFETIVO, POUCO EFETIVO ou
       NÃO AFETA na borda de cima de cada golpe, sem cobrir o nome.
-- [ ] **EFICÁCIA, em dupla** (na `teste-local11` as duas estão trocadas de
-      lado; corrigido em 24/12, conferir na próxima build): duas etiquetas por golpe, uma para cada
+- [x] **EFICÁCIA, em dupla** (na `teste-local11` as duas estão trocadas de
+      lado; corrigido e conferido em 24/12): duas etiquetas por golpe, uma para cada
       inimigo (a da esquerda é a do inimigo da esquerda na escolha do alvo).
 - [ ] **EFICÁCIA, espécie nova**: nada na primeira batalha contra ela; na
       segunda, aparece, mesmo sem ter capturado.
