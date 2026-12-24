@@ -507,7 +507,9 @@ O maior volume do projeto, sem equivalente no wiki.
             lojas especiais, tutores, CRECHE) só na tela de baixo, agora com
             a quantidade, o remetente e o nível nas linhas (patch 0119); e o
             inimigo que às vezes sumia em batalha em dupla ao ser escolhido
-            por toque (erro também do port original).
+            por toque (erro também do port original). E o AVISO DE PEGAR
+            deixa de ser mensagem da batalha: vira um aviso no canto da tela
+            de cima, de volta ao mapa.
       - Também para a próxima build de teste (21/12), sem PR e para todos os
         idiomas menos o japonês: a opção NOMES DOS NPCS, desligada de
         início: o nome de quem fala em uma etiqueta acima da caixa de texto,

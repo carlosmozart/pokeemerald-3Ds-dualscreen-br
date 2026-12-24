@@ -11,6 +11,10 @@ Anote numa foto o que estiver errado.
 
 - [ ] **Inimigo que sumia em dupla**: escolher por toque o inimigo da
       esquerda, várias vezes na mesma batalha. Os dois continuam visíveis.
+- [ ] **AVISO DE PEGAR no mapa**: ZIGZAGOON sem item na equipe; ao voltar da
+      batalha, "ZIGZAGOON achou POÇÃO!" aparece em cima, à esquerda, por três
+      segundos, e some sozinho (foto). Com um treinador que fala depois da
+      luta, só aparece no fim da conversa. START o esconde na hora.
 - [ ] **Listas só embaixo**: PC → itens (retirar e jogar fora): em cima ficam
       o título, a descrição e o desenho; embaixo, os nomes com a quantidade.
       Trocar a ordem com SELECT também.
@@ -145,7 +149,7 @@ captura e os itens registrados gravam nele.
 - [x] **EFICÁCIA, em dupla** (na `teste-local11` as duas estão trocadas de
       lado; corrigido e conferido em 24/12): duas etiquetas por golpe, uma para cada
       inimigo (a da esquerda é a do inimigo da esquerda na escolha do alvo).
-- [ ] **EFICÁCIA, espécie nova**: nada na primeira batalha contra ela; na
+- [x] **EFICÁCIA, espécie nova**: nada na primeira batalha contra ela; na
       segunda, aparece, mesmo sem ter capturado.
 
 ## Novidades da teste-local8
