@@ -7,6 +7,13 @@ depois deste teste e da sua autorização.
 Os itens seguem a ordem do jogo, a partir da ida ao 3º ginásio (MAUVILLE).
 Anote numa foto o que estiver errado.
 
+## Para a próxima build: nomes mais naturais (24/12)
+
+- [ ] **Golpes**: ATAQ. DE ASA no lugar de ATAQUE ASA; também ATAQ. DO CÉU,
+      ATQ. DE LAMA, RAJ. DE FOGO, VISÃO FUTURA e PODER ANTIGO.
+- [ ] **Itens**: SUPER REPEL., REPEL. MÁXIMO, ACH. DE ITENS e BISC. DE LAVA
+      inteiros na BOLSA e na loja.
+
 ## Novidade da teste-local11: nome dos treinadores
 
 - [x] **NOMES DOS NPCS com treinadores**: quando um treinador desafia você, a
