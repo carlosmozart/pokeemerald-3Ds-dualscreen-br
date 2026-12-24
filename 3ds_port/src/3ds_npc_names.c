@@ -41,7 +41,7 @@ s16 CtrText_PrinterPage(u8 windowId, const u8 *str); /* text.c */
 /* Free while a message is up: after the coins' window (0x141, 16 tiles) and
  * the yes/no's, before the box's (0x194). The start menu's is closed then. */
 #define TAG_BLOCK 0x151
-#define TAG_TILES_MAX 22
+#define TAG_TILES_MAX 28
 #define TAG_FILL 1     /* the palette's white */
 #define TAG_EDGE 13    /* the box's edge */
 /* Frames a message may take to draw its box (Task_DrawFieldMessage: two). */
