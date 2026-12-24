@@ -41,8 +41,9 @@
   for what that one holds.
 - KEEP FREED ITEM (OPTIONS > GENERAL > ITEMS, off by default): the item of a
   Pokémon released in the PC goes to the Bag, or to the PC when the Bag is full.
-- PICKUP NOTICE (OPTIONS > GENERAL > ITEMS, off by default): after a battle, a
-  message for each Pokémon that found an item with Pickup.
+- PICKUP NOTICE (OPTIONS > GENERAL > ITEMS, off by default): back on
+  the map after a battle, a small notice on the top screen for each Pokémon
+  that found an item with Pickup.
 - BERRY LIST (OPTIONS > GENERAL > ITEMS, off by default): a tap on the map's
   title shows the berry trees come across so far, by route: the berry, how many
   trees, and whether it is ready or in how many hours.
