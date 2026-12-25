@@ -444,8 +444,8 @@ O maior volume do projeto, sem equivalente no wiki.
         na build em português ("Aperte START para sair.").
 - [ ] Pendências achadas nos testes da 0.6, ainda sem PR: a transição da
       primeira batalha de cada sessão trava cerca de meio segundo (do port,
-      não da tradução), o quadro de PS que pula no início da batalha (falta
-      um vídeo no modo 2D para achar a causa) e o SIM/NÃO da tela de
+      não da tradução), o quadro de PS que pula no início da batalha (causa
+      achada no vídeo de 24/12, corrigido na `teste-local13`) e o SIM/NÃO da tela de
       evolução, que já usa o toque mas ainda não foi visto no 3DS.
       - [ ] Em teste na `teste-local7` (20/12), ainda sem PR: o "Lv" das
             telas GBA desenhado como "Nv" nas cinco fontes (patch 0112 e o
@@ -502,14 +502,19 @@ O maior volume do projeto, sem equivalente no wiki.
             RELEMBRAR MAIS (pré-evoluções e os tutores de uso único que já
             ensinaram; sem os da BATTLE FRONTIER). Funções novas: consultar
             o autor antes do PR.
-      - [ ] Para a próxima build (24/12), sem PR e para todos os idiomas:
+      - [ ] Na `teste-local13` (24/12), sem PR e para todos os idiomas:
             as listas com rolagem do mapa (itens e cartas do PC, decorações,
             lojas especiais, tutores, CRECHE) só na tela de baixo, agora com
             a quantidade, o remetente e o nível nas linhas (patch 0119); e o
             inimigo que às vezes sumia em batalha em dupla ao ser escolhido
             por toque (erro também do port original). E o AVISO DE PEGAR
             deixa de ser mensagem da batalha: vira um aviso no canto da tela
-            de cima, de volta ao mapa.
+            de cima, de volta ao mapa. Também as cores trocadas nos efeitos do
+            mapa quando faltam paletas (as POKé BOLAS do começo da batalha, o
+            POKéMON da ESMAGA PEDRA; patch 0120, erro também do port original)
+            e o nome da VICTORIA WINSTRATE na etiqueta (patch 0115). E o quadro
+            de PS do inimigo, que sumia por um instante ao entrar (visto no
+            vídeo em 2D de 24/12; erro também do port original).
       - Também para a próxima build de teste (21/12), sem PR e para todos os
         idiomas menos o japonês: a opção NOMES DOS NPCS, desligada de
         início: o nome de quem fala em uma etiqueta acima da caixa de texto,

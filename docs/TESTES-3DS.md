@@ -1,14 +1,23 @@
-# Testes no 3DS: teste-local12
+# Testes no 3DS: teste-local13
 
-Build: `E:\GitHub\emerald3ds-dev\build\teste-local12.3dsx` (24/12/2026). Ela
-substitui a `teste-local11`. Nada disto tem PR ainda: só
+Build: `E:\GitHub\emerald3ds-dev\build\teste-local13.3dsx` (24/12/2026). Ela
+substitui a `teste-local12`. Nada disto tem PR ainda: só
 depois deste teste e da sua autorização.
 
 Os itens seguem a ordem do jogo, a partir da ida ao 3º ginásio (MAUVILLE).
 Anote numa foto o que estiver errado.
 
-## Para a próxima build (ainda não compilada)
+## Novidade da teste-local13
 
+- [ ] **POKé BOLAS do começo da batalha**: as bolas que rolam na tela ficam
+      vermelhas e brancas, e não verdes ou amarelas. Testar saindo do mato e
+      contra um treinador (foto se ainda sair errado).
+- [ ] **ESMAGA PEDRA**: o POKéMON da animação com as mesmas cores da tela de
+      DADOS, no mesmo lugar de antes e mais de uma vez.
+- [ ] **Quadro de PS do inimigo**: no começo da batalha ele entra pela
+      esquerda sem sumir no meio do caminho.
+- [ ] **VICTORIA** (ROTA 111, família WINSTRATE): a primeira fala mostra
+      VICTORIA na etiqueta, e não VICTOR.
 - [ ] **Inimigo que sumia em dupla**: escolher por toque o inimigo da
       esquerda, várias vezes na mesma batalha. Os dois continuam visíveis.
 - [ ] **AVISO DE PEGAR no mapa**: ZIGZAGOON sem item na equipe; ao voltar da
@@ -71,7 +80,7 @@ Todas vêm desligadas. As quatro primeiras ficam em OPÇÕES → GERAL → ITENS
       "DAMA DA SOMBRINHA"… sem cortar na caixa da batalha.
 - [ ] **Família WINSTRATE** (ROTA 111): "VICTOR WINSTRATE", com o sobrenome
       depois do nome, na batalha e na etiqueta; o mesmo com VICTORIA, VIVI e
-      VICKY.
+      VICKY. VIVI e VICKY conferidas; falta a VICTORIA, na teste-local13.
 - [x] **Registrar um treinador no POKéNAV**: "O POKéNAV registrou" e o nome.
 
 ## Correções da teste-local10 (achadas nas fotos de 23/12)
@@ -82,7 +91,7 @@ Todas vêm desligadas. As quatro primeiras ficam em OPÇÕES → GERAL → ITENS
 - [x] **APELIDO no menu da equipe**: o mesmo título certo.
 - [x] **O ? de MAIS REGISTRADOS**: "o Y (SELECT) abre…", com os parênteses, e
       não "?SELECT??".
-- [ ] **NOMES DOS NPCS**: a etiqueta continua quando o personagem fala em
+- [x] **NOMES DOS NPCS**: a etiqueta continua quando o personagem fala em
       outra mensagem (80 falas): WALLY depois da batalha em MAUVILLE, a MAMÃE
       na mudança, MAY e BRENDAN antes de batalhar.
 
@@ -226,7 +235,7 @@ Já redesenhado na `teste-local8`.
       opções).
 - [x] **Tela de baixo na batalha**: os níveis da equipe com "NV", como o
       "LV" do menu HD em inglês.
-- [ ] **Vídeo, no modo 2D (sem o voxel)**: o começo de uma batalha
+- [x] **Vídeo, no modo 2D (sem o voxel)**: o começo de uma batalha
       selvagem e um POKéMON derrotado. Serve para achar a causa do quadro
       de PS que se adianta e do resto de imagem no canto direito.
 - [ ] **Primeira batalha depois de abrir o jogo**: a transição ainda dá
