@@ -75,7 +75,7 @@ Todas vêm desligadas. As quatro primeiras ficam em OPÇÕES → GERAL → ITENS
       AQUA" na etiqueta e na batalha, no lugar de "EQUIPE AQUA GRUNT".
 - [x] **Treinadoras**: "TREINADORA ÁS JENNIFER", "CRIADORA {PKMN} LYDIA" e,
       na batalha, "TREINADORA {PKMN} MAY".
-- [ ] **Duplas**: "GÊMEAS GINA E MIA querem batalhar!" e "mandaram"; na ROTA
+- [x] **Duplas**: "GÊMEAS GINA E MIA querem batalhar!" e "mandaram"; na ROTA
       117, "VETERANA E CALOURA ANNA E MEG" (foto).
 - [x] **Classes por extenso**: "CRIADOR DE AVES", "NADADORA MIRIM",
       "DAMA DA SOMBRINHA"… sem cortar na caixa da batalha.
@@ -207,7 +207,7 @@ captura e os itens registrados gravam nele.
 - [ ] **RELEMBRAR, a tela**: escolher um golpe, trocar por outro e conferir
       no RESUMO; na HD, o jogo volta ao mapa, com a tela de cima normal; no
       menu clássico, volta para a equipe. Repetir desistindo com B.
-- [ ] **ESQUECER MOS** (mesma aba, vem desligada): trocar um golpe de MO por
+- [x] **ESQUECER MOS** (mesma aba, vem desligada): trocar um golpe de MO por
       outro, com uma MT e ao subir de nível; desligada, o jogo recusa.
 - [ ] **Versão 0.6.1** nas opções.
 
