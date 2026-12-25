@@ -59,7 +59,7 @@ Todas vêm desligadas. As quatro primeiras ficam em OPÇÕES → GERAL → ITENS
 
 - [x] **Golpes**: ATAQ. DE ASA no lugar de ATAQUE ASA; também ATAQ. DO CÉU,
       ATQ. DE LAMA, RAJ. DE FOGO, VISÃO FUTURA e PODER ANTIGO.
-- [ ] **Itens**: SUPER REPEL., REPEL. MÁXIMO, ACH. DE ITENS e BISC. DE LAVA
+- [x] **Itens**: SUPER REPEL., REPEL. MÁXIMO, ACH. DE ITENS e BISC. DE LAVA
       inteiros na BOLSA e na loja.
 
 ## Novidade da teste-local11: nome dos treinadores
@@ -69,15 +69,15 @@ Todas vêm desligadas. As quatro primeiras ficam em OPÇÕES → GERAL → ITENS
 - [x] **Falar com ele depois da batalha**: a mesma etiqueta.
 - [x] **Líderes de ginásio**: só o nome ("WATTSON"), antes da batalha e ao
       explicar a insígnia.
-- [ ] **Nome comprido** ("TREINADORA ÁS JENNIFER"): inteiro dentro da etiqueta
+- [x] **Nome comprido** ("TREINADORA ÁS JENNIFER"): inteiro dentro da etiqueta
       (foto).
 - [ ] **Capangas da EQUIPE AQUA e da EQUIPE MAGMA**: "CAPANGA DA EQUIPE
       AQUA" na etiqueta e na batalha, no lugar de "EQUIPE AQUA GRUNT".
-- [ ] **Treinadoras**: "TREINADORA ÁS JENNIFER", "CRIADORA {PKMN} LYDIA" e,
+- [x] **Treinadoras**: "TREINADORA ÁS JENNIFER", "CRIADORA {PKMN} LYDIA" e,
       na batalha, "TREINADORA {PKMN} MAY".
 - [ ] **Duplas**: "GÊMEAS GINA E MIA querem batalhar!" e "mandaram"; na ROTA
       117, "VETERANA E CALOURA ANNA E MEG" (foto).
-- [ ] **Classes por extenso**: "CRIADOR DE AVES", "NADADORA MIRIM",
+- [x] **Classes por extenso**: "CRIADOR DE AVES", "NADADORA MIRIM",
       "DAMA DA SOMBRINHA"… sem cortar na caixa da batalha.
 - [x] **Família WINSTRATE** (ROTA 111): "VICTOR WINSTRATE", com o sobrenome
       depois do nome, na batalha e na etiqueta; o mesmo com VICTORIA, VIVI e
@@ -134,7 +134,7 @@ captura e os itens registrados gravam nele.
       o nome muda e a tela volta para a equipe. Sem APELIDO nos ovos e nos
       recebidos em troca. Com três golpes de campo ou mais, pode não caber.
 - [x] **APELIDO com os menus clássicos ligados**: o mesmo caminho.
-- [ ] **MAPA SEM VENENO**: com um POKéMON envenenado, andar: os PS não caem e
+- [x] **MAPA SEM VENENO**: com um POKéMON envenenado, andar: os PS não caem e
       a tela não pisca. Em batalha o veneno continua.
 - [x] **TROCA NA CAPTURA, equipe cheia**: depois da captura e antes do
       apelido, "Trocar um POKéMON da equipe pelo que você capturou?" (começa
@@ -142,7 +142,7 @@ captura e os itens registrados gravam nele.
       novo fica no lugar dele. Conferir a equipe e a caixa depois.
 - [ ] **TROCA NA CAPTURA, recusas**: NÃO ou VOLTAR mandam o novo para o PC,
       como antes. Quem segura CARTA, ou é o único com SURFAR ou MERGULHO, não
-      pode ir, e a mensagem explica.
+      pode ir, e a mensagem explica. (NÃO conferido em 24/12; faltam as recusas.)
 - [ ] **TROCA NA CAPTURA, com o POKéMON que está lutando** e na ZONA DE SAFÁRI.
 
 ## Correções da teste-local9
