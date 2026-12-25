@@ -504,9 +504,8 @@ O maior volume do projeto, sem equivalente no wiki.
             o autor antes do PR.
       - [ ] PRs de 24/12, separados em três e testados no PC:
             as 17 funções novas, desligadas de início, foram enviadas como
-            sugestões (PR 363 do port original); as correções do port e o
-            português estão prontos no PC, sem enviar, à espera da
-            autorização. Ficaram de fora do PR do português as artes ainda
+            sugestões (PR 363 do port original); as correções do port no PR
+            364 e o português no PR 365. Falta o autor responder. Ficaram de fora do PR do português as artes ainda
             não vistas no 3DS: estojo de POKéBLOCK, misturador, teclado
             clássico, FALA FÁCIL, concurso, PASSE DA FRONTEIRA e bate-papo.
       - [ ] Na `teste-local13` (24/12), sem PR e para todos os idiomas:
