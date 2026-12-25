@@ -515,7 +515,8 @@ O maior volume do projeto, sem equivalente no wiki.
             e o nome da VICTORIA WINSTRATE na etiqueta (patch 0115). E o quadro
             de PS do inimigo, que sumia por um instante ao entrar (visto no
             vídeo em 2D de 24/12; erro também do port original). Conferidos no
-            3DS em 24/12: as listas, as cores e o quadro de PS.
+            3DS em 24/12: as listas, as cores, o quadro de PS e a
+            batalha em dupla.
       - Também para a próxima build de teste (21/12), sem PR e para todos os
         idiomas menos o japonês: a opção NOMES DOS NPCS, desligada de
         início: o nome de quem fala em uma etiqueta acima da caixa de texto,

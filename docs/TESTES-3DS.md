@@ -19,7 +19,7 @@ Anote numa foto o que estiver errado.
 - [x] **VICTORIA** (ROTA 111, família WINSTRATE): a primeira fala mostra
       VICTORIA na etiqueta, e não VICTOR. A batalha não se repete: conferido
       só no PC.
-- [ ] **Inimigo que sumia em dupla**: escolher por toque o inimigo da
+- [x] **Inimigo que sumia em dupla**: escolher por toque o inimigo da
       esquerda, várias vezes na mesma batalha. Os dois continuam visíveis.
 - [ ] **AVISO DE PEGAR no mapa**: ZIGZAGOON sem item na equipe; ao voltar da
       batalha, "ZIGZAGOON achou POÇÃO!" aparece em cima, à esquerda, por três
