@@ -143,7 +143,8 @@ captura e os itens registrados gravam nele.
 - [ ] **TROCA NA CAPTURA, recusas**: NÃO ou VOLTAR mandam o novo para o PC,
       como antes. Quem segura CARTA, ou é o único com SURFAR ou MERGULHO, não
       pode ir, e a mensagem explica. (NÃO conferido em 24/12; faltam as recusas.)
-- [ ] **TROCA NA CAPTURA, com o POKéMON que está lutando** e na ZONA DE SAFÁRI.
+- [x] **TROCA NA CAPTURA, com o POKéMON que está lutando** (24/12, AZUMARILL).
+- [ ] **TROCA NA CAPTURA, na ZONA DE SAFÁRI**.
 
 ## Correções da teste-local9
 
