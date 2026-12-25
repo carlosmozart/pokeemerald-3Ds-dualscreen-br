@@ -9,26 +9,27 @@ Anote numa foto o que estiver errado.
 
 ## Novidade da teste-local13
 
-- [ ] **POKé BOLAS do começo da batalha**: as bolas que rolam na tela ficam
+- [x] **POKé BOLAS do começo da batalha**: as bolas que rolam na tela ficam
       vermelhas e brancas, e não verdes ou amarelas. Testar saindo do mato e
       contra um treinador (foto se ainda sair errado).
-- [ ] **ESMAGA PEDRA**: o POKéMON da animação com as mesmas cores da tela de
+- [x] **ESMAGA PEDRA**: o POKéMON da animação com as mesmas cores da tela de
       DADOS, no mesmo lugar de antes e mais de uma vez.
-- [ ] **Quadro de PS do inimigo**: no começo da batalha ele entra pela
+- [x] **Quadro de PS do inimigo**: no começo da batalha ele entra pela
       esquerda sem sumir no meio do caminho.
-- [ ] **VICTORIA** (ROTA 111, família WINSTRATE): a primeira fala mostra
-      VICTORIA na etiqueta, e não VICTOR.
+- [x] **VICTORIA** (ROTA 111, família WINSTRATE): a primeira fala mostra
+      VICTORIA na etiqueta, e não VICTOR. A batalha não se repete: conferido
+      só no PC.
 - [ ] **Inimigo que sumia em dupla**: escolher por toque o inimigo da
       esquerda, várias vezes na mesma batalha. Os dois continuam visíveis.
 - [ ] **AVISO DE PEGAR no mapa**: ZIGZAGOON sem item na equipe; ao voltar da
       batalha, "ZIGZAGOON achou POÇÃO!" aparece em cima, à esquerda, por três
       segundos, e some sozinho (foto). Com um treinador que fala depois da
       luta, só aparece no fim da conversa. START o esconde na hora.
-- [ ] **Listas só embaixo**: PC → itens (retirar e jogar fora): em cima ficam
+- [x] **Listas só embaixo**: PC → itens (retirar e jogar fora): em cima ficam
       o título, a descrição e o desenho; embaixo, os nomes com a quantidade.
       Trocar a ordem com SELECT também.
 - [ ] **CARTAS do PC**: as linhas de baixo mostram quem mandou.
-- [ ] **CRECHE** com dois POKéMON: a lista de baixo mostra o nome e o nível, e
+- [x] **CRECHE** com dois POKéMON: a lista de baixo mostra o nome e o nível, e
       o toque escolhe.
 - [ ] **Decorações** (quarto ou BASE SECRETA): bola vermelha ou azul na linha
       das que estão em uso.
@@ -78,9 +79,9 @@ Todas vêm desligadas. As quatro primeiras ficam em OPÇÕES → GERAL → ITENS
       117, "VETERANA E CALOURA ANNA E MEG" (foto).
 - [ ] **Classes por extenso**: "CRIADOR DE AVES", "NADADORA MIRIM",
       "DAMA DA SOMBRINHA"… sem cortar na caixa da batalha.
-- [ ] **Família WINSTRATE** (ROTA 111): "VICTOR WINSTRATE", com o sobrenome
+- [x] **Família WINSTRATE** (ROTA 111): "VICTOR WINSTRATE", com o sobrenome
       depois do nome, na batalha e na etiqueta; o mesmo com VICTORIA, VIVI e
-      VICKY. VIVI e VICKY conferidas; falta a VICTORIA, na teste-local13.
+      VICKY. VIVI e VICKY conferidas no 3DS; a VICTORIA, só no PC.
 - [x] **Registrar um treinador no POKéNAV**: "O POKéNAV registrou" e o nome.
 
 ## Correções da teste-local10 (achadas nas fotos de 23/12)
@@ -99,14 +100,14 @@ Todas vêm desligadas. As quatro primeiras ficam em OPÇÕES → GERAL → ITENS
 
 - [x] **OPÇÕES → MUNDO → AJUDAS**: ligar CLIMA E TURNOS (vem desligada) e ler
       o **?**. EFICÁCIA passou para a aba GOLPES e continua como você deixou.
-- [ ] **Clima**: com chuva, sol, areia ou granizo, o nome e os turnos que
+- [x] **Clima**: com chuva, sol, areia ou granizo, o nome e os turnos que
       faltam (contando o atual) entre LUTAR e BOLSA; em vermelho no último.
       Clima do mapa ou de habilidade aparece sem número, porque não acaba
       sozinho.
 - [x] **Efeitos de cada lado**: embaixo dos botões, INIMIGO e VOCÊ com
       REFLETIR, TELA DE LUZ, SALVAGUARDA e NÉVOA (turnos) e TACHINHAS
       (camadas, ×1 a ×3).
-- [ ] **Junto com MUDANÇAS ATRIB.**: as duas linhas do meio sem se cobrir e
+- [x] **Junto com MUDANÇAS ATRIB.**: as duas linhas do meio sem se cobrir e
       sem cobrir os botões.
 - Para testar já: as MTs de DANÇA CHUVA, DIA DE SOL, REFLETIR ou TELA DE LUZ
   (se ainda não tiver, TRAPAÇAS → ITENS dá uma; faça uma cópia do save antes).
@@ -251,7 +252,7 @@ Já redesenhado na `teste-local8`.
 
 ## Depois do 3º ginásio
 
-- [ ] **CENTRO DE CUIDADOS** (ROTA 117): o nível dos POKéMON deixados
+- [x] **CENTRO DE CUIDADOS** (ROTA 117): o nível dos POKéMON deixados
       aparece como "Nv".
 
 ## Opcional
