@@ -321,7 +321,7 @@ O maior volume do projeto, sem equivalente no wiki.
   - [x] Treinadores comuns das rotas (`data/text/trainers.inc`, 1.142
         textos) e a ZONA DE SAFÁRI (`data/scripts/safari_zone.inc`), 09/10
   - [x] Os outros `data/scripts` compartilhados (homem de MAUVILLE, salão
-        de concursos, moça de LILYCOVE, LIQUIDIFICADOR, CENTRO DE CUIDADOS,
+        de concursos, moça de LILYCOVE, LIQUIDIFICADOR, CRECHE,
         BASES SECRETAS, árvores de FRUTA, golpes de campo, ROLETA e os
         PRESENTES MISTERIOSOS: 22 arquivos, cerca de 470 textos), 09/10
   - [x] O resto de `src/strings.c` (09/10, a pedido do usuário): todos os
@@ -492,7 +492,7 @@ O maior volume do projeto, sem equivalente no wiki.
       - [ ] Para a `teste-local11`, sem PR: NOMES DOS NPCS também para os
             treinadores, com a classe e o nome da batalha, em 1.134 falas de
             antes e depois da luta. Moradores comuns não têm nome no jogo.
-            E "EQUIPE AQUA GRUNT" virou "CAPANGA DA EQUIPE AQUA" na
+            E "EQUIPE AQUA GRUNT" virou "RECRUTA DA EQUIPE AQUA" na
             etiqueta e na batalha; também o feminino das classes, as classes
             por extenso, as duplas no plural e VICTOR WINSTRATE (patch 0117).
       - [ ] Na `teste-local12` (24/12), sem PR e para todos os

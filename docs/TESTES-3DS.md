@@ -71,7 +71,7 @@ Todas vêm desligadas. As quatro primeiras ficam em OPÇÕES → GERAL → ITENS
       explicar a insígnia.
 - [x] **Nome comprido** ("TREINADORA ÁS JENNIFER"): inteiro dentro da etiqueta
       (foto).
-- [ ] **Capangas da EQUIPE AQUA e da EQUIPE MAGMA**: "CAPANGA DA EQUIPE
+- [ ] **Recrutas da EQUIPE AQUA e da EQUIPE MAGMA**: "RECRUTA DA EQUIPE
       AQUA" na etiqueta e na batalha, no lugar de "EQUIPE AQUA GRUNT".
 - [x] **Treinadoras**: "TREINADORA ÁS JENNIFER", "CRIADORA {PKMN} LYDIA" e,
       na batalha, "TREINADORA {PKMN} MAY".
@@ -253,7 +253,7 @@ Já redesenhado na `teste-local8`.
 
 ## Depois do 3º ginásio
 
-- [x] **CENTRO DE CUIDADOS** (ROTA 117): o nível dos POKéMON deixados
+- [x] **CRECHE POKéMON** (ROTA 117): o nível dos POKéMON deixados
       aparece como "Nv".
 
 ## Opcional
