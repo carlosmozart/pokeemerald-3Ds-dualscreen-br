@@ -2657,8 +2657,8 @@ DECORAR
 [gText_PutAway] 17efaae8bd
 GUARDAR
 
-[gText_Toss2] 4e8ae1245c width=48
-JOGAR
+[gText_Toss2] 4e8ae1245c width=56
+DESCARTAR
 
 [gText_PutOutSelectedDecorItem] 33ddec06a2 width=208
 Coloca a decoração escolhida.
