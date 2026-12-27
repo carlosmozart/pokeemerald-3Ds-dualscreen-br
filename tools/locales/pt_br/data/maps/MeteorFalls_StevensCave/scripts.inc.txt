@@ -1,4 +1,4 @@
-# CATARATA DOS METEOROS: a caverna do STEVEN (pós-jogo).
+# CACHOEIRA DO METEORO: a caverna do STEVEN (pós-jogo).
 
 [MeteorFalls_StevensCave_Text_ShouldKnowHowGoodIAmExpectWorst] 4fe1efd46e
 STEVEN: Nossa, {PLAYER}{KUN}.\n
